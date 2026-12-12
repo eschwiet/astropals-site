@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="author" content="Edward W. Schwieterman">
+  <meta name="description" content="The Schwieterman Lab at UC Riverside studies rocky exoplanets, planetary atmospheres, biosignatures, and the search for life beyond Earth.">
+  <title>Planetary Astrobiology Lab | Exoplanets and Astrobiology at UC Riverside</title>
+  <link rel="stylesheet" href="schwieterman-lab-v2.css">
+  <link rel="stylesheet" href="schwieterman-lab-v3.css">
+  <link rel="stylesheet" href="schwieterman-lab-v4.css">
+  <script src="schwieterman-lab-v3.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "VideoObject",
+        "name": "Earth as an Exoplanet",
+        "description": "A simulation of the changing disk-integrated reflected-light spectrum of modern Earth as seen from the Moon.",
+        "contentUrl": "assets/research/earth-from-moon-spectrum.mp4",
+        "thumbnailUrl": "assets/research/earth-spectrum-poster.jpg",
+        "duration": "PT42S",
+        "creator": { "@type": "Person", "name": "Jacob Lustig-Yaeger" },
+        "creditText": "Animation by Jacob Lustig-Yaeger. Modeled spectra by Eddie Schwieterman and the Virtual Planetary Laboratory team."
+      },
+      {
+        "@type": "ImageObject",
+        "name": "How Earth’s biosignatures changed over time",
+        "contentUrl": "assets/research/earth-biosignatures-through-time.jpg",
+        "creditText": "G. Arney, S. Domagal-Goldman, and T. B. Griswold (NASA Goddard), for the LUVOIR study.",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "isBasedOn": "https://link.springer.com/article/10.1007/s11214-026-01265-y#Fig7",
+        "citation": [
+          "https://aspbooks.org/a/volumes/article_details/?paper_id=41288",
+          "https://www.nationalacademies.org/read/26141/chapter/3"
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell nav-row">
+      <a class="brand lab-brand" href="#top">
+        <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="10.5" fill="none" stroke="currentColor" stroke-width="1.7"/><ellipse cx="22" cy="22" rx="20" ry="6" transform="rotate(-34 22 22)" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="34" cy="10" r="3" fill="#ffcf89"/></svg>
+        <span>Planetary Astrobiology Lab <small>(Schwieterman Lab | the PALs)</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#people">People</a>
+        <a href="#collaborations">Collaborations</a>
+        <a href="#papers">Papers</a>
+        <a href="#media">In the Media</a>
+        <a href="#join">Join us</a>
+      </nav>
+      <details class="section-menu">
+        <summary>Jump to section</summary>
+        <nav aria-label="Main navigation">
+          <a href="#research">Research</a>
+          <a href="#people">People</a>
+          <a href="#collaborations">Collaborations</a>
+          <a href="#papers">Papers</a>
+          <a href="#media">In the Media</a>
+          <a href="#join">Join us</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Exoplanets and Astrobiology at UC Riverside</p>
+          <h1 id="hero-title">Can we recognize life <em>from afar?</em></h1>
+          <p class="hero-lead">We study planetary atmospheres and look for clues that could distinguish a living planet from a lifeless one.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#research">Explore our research</a>
+            <a class="button button-ghost" href="#people">Meet the group</a>
+          </div>
+        </div>
+        <div class="hero-slideshow" role="group" aria-label="Planet illustrations">
+          <div class="slide-controls" hidden>
+            <button type="button" class="slide-motion">Pause slideshow</button>
+          </div>
+          <div class="slides" aria-live="off">
+            <figure class="hero-slide">
+              <svg viewBox="0 0 580 480" role="img" aria-labelledby="planet-title planet-desc">
+              <title id="planet-title">An illustrated rocky planet and its atmosphere</title><desc id="planet-desc">A teal planet with a sunlit crescent, a faint orbital path, and a thin atmospheric rim. It does not depict a real discovery.</desc>
+              <defs>
+              <radialGradient id="world" cx="27%" cy="36%" r="80%"><stop stop-color="#8ccfbc"/><stop offset=".22" stop-color="#367f83"/><stop offset=".54" stop-color="#195666"/><stop offset=".78" stop-color="#102c44"/><stop offset="1" stop-color="#091623"/></radialGradient>
+              <linearGradient id="dark" x2="1" y2=".2" gradientUnits="objectBoundingBox"><stop stop-color="#061520" stop-opacity="0"/><stop offset=".51" stop-color="#07131f" stop-opacity=".06"/><stop offset="1" stop-color="#060e19" stop-opacity=".91"/></linearGradient>
+              <linearGradient id="rim" x2="1" y2=".6"><stop stop-color="#b8fff0"/><stop offset=".45" stop-color="#46aeae"/><stop offset="1" stop-color="#32606b" stop-opacity=".16"/></linearGradient>
+              <radialGradient id="halo"><stop offset=".58" stop-color="#2ba49e" stop-opacity="0"/><stop offset=".70" stop-color="#42a9a4" stop-opacity=".25"/><stop offset="1" stop-color="#42a9a4" stop-opacity="0"/></radialGradient>
+              <clipPath id="sphere"><circle cx="302" cy="234" r="151"/></clipPath>
+              <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".053" numOctaves="3" seed="17"/></filter>
+              </defs>
+              <g fill="#aad8de" opacity=".64"><circle cx="87" cy="102" r="1.3"/><circle cx="162" cy="56" r="1.6"/><circle cx="469" cy="49" r="1.25"/><circle cx="517" cy="151" r="1.5"/><circle cx="535" cy="333" r="1.2"/><circle cx="378" cy="414" r="1.5"/><circle cx="131" cy="357" r="1.1"/><circle cx="42" cy="277" r="1.4"/><circle cx="212" cy="423" r="1.2"/><circle cx="418" cy="73" r=".8"/><circle cx="487" cy="386" r="1"/><circle cx="45" cy="152" r=".75"/><circle cx="298" cy="38" r=".8"/></g>
+              <circle cx="302" cy="234" r="227" fill="url(#halo)"/>
+              <ellipse cx="300" cy="234" rx="248" ry="91" transform="rotate(-24 300 234)" fill="none" stroke="#76bbc0" stroke-opacity=".35" stroke-width="1"/>
+              <circle cx="302" cy="234" r="151" fill="url(#world)"/>
+              <g clip-path="url(#sphere)">
+              <path d="M136 122C169 101 195 102 211 120L242 128 246 146 269 153 260 167 227 169 214 184 191 184 178 212 150 212 129 199ZM285 92l41-9 46 11 39 25 2 27-34 11-15-13-38 10-23-20-25-11zM177 242l17-16 34 6 8 16 25 5 17 21-16 16-18 7-4 21-24 31-19 8-6-27-13-18 7-23-18-19zM343 225l26-17 35 17 23-3 22 16 17 35-34 27-29-10-18 15-24-16-30-3-9-28zM293 344l20-20 28 6 12 22-9 32-56 5-6-17z" fill="#8d9c65" opacity=".74"/>
+              <path d="M156 127C226 145 275 98 354 121S434 147 461 158M130 200C224 172 255 220 330 205S419 167 476 196M143 278C213 245 274 296 346 271S421 224 467 248M166 316C223 330 248 322 297 307S382 304 426 321M188 108C263 87 314 110 362 103" fill="none" stroke="#d6f1de" stroke-width="8" opacity=".23" stroke-linecap="round"/>
+              <rect x="147" y="80" width="310" height="310" filter="url(#grain)" opacity=".14" style="mix-blend-mode:screen"/>
+              <circle cx="302" cy="234" r="151" fill="url(#dark)"/>
+              </g>
+              <circle cx="302" cy="234" r="152" stroke="url(#rim)" stroke-width="2.6" fill="none"/><circle cx="302" cy="234" r="155.5" stroke="url(#rim)" stroke-opacity=".25" fill="none"/>
+              <path d="M78 342c74 1 210-30 333-98 66-36 101-64 114-96" stroke="#a7e4dd" stroke-opacity=".45" fill="none" stroke-dasharray="2 4"/><circle cx="487" cy="188" r="4.4" fill="#ffce88"/><circle cx="487" cy="188" r="8.5" fill="none" stroke="#ffce88" stroke-opacity=".42"/>
+              </svg>
+              <div class="hero-observation">
+                <div>
+                  <img src="assets/research/hwo-concept.png" width="1100" height="760" alt="Concept rendering of a space telescope with a segmented mirror and solar arrays">
+                  <a href="https://science.nasa.gov/svs/habitable-worlds-observatory-hwo-animations-and-stills/">HWO concept</a>
+                  <span>NASA SVS / Jonathan North</span>
+                </div>
+                <div>
+                  <svg class="earth-schematic" viewBox="0 0 232 134" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="hero-spectrum-title hero-spectrum-desc">
+                    <title id="hero-spectrum-title">Illustrative Earth-like reflected-light spectrum with ozone</title>
+                    <desc id="hero-spectrum-desc">The curve from 0.25 to 0.97 micrometers shows strong near-ultraviolet absorption from ozone in the Hartley band, recovering gradually through the Huggins bands. Labels also mark oxygen at 0.762 and water vapor near 0.94 micrometers.</desc>
+                    <path d="M33 20H59V96H33Z" fill="#80a9dd" opacity=".15"/>
+                    <path d="M33 45h187 M33 71h187" fill="none" stroke="#345263"/>
+                    <path d="M33 20v76h187 M33.0 96v4 M97.9 96v4 M162.9 96v4 M214.8 96v4" fill="none" stroke="#7b98aa"/>
+                    <path d="M33.0 93.1 33.7 93.1 34.3 93.1 35.0 93.0 35.7 93.0 36.4 93.0 37.0 93.0 37.7 92.9 38.2 92.9 38.4 92.9 39.0 92.8 39.7 92.8 40.4 92.7 41.0 92.6 41.7 92.5 42.4 92.4 43.1 92.2 43.4 92.1 43.7 91.9 44.4 91.3 45.1 90.4 45.7 89.2 46.4 87.9 46.5 87.7 47.1 86.4 47.7 84.4 48.4 82.1 49.1 79.5 49.8 76.7 49.9 76.1 50.4 73.4 51.1 69.4 51.8 65.1 52.4 60.9 53.0 57.9 53.1 57.3 53.8 54.0 54.4 50.9 55.1 48.0 55.8 45.4 56.4 43.4 56.5 43.1 57.1 41.0 57.8 39.0 58.5 37.2 59.1 35.6 59.8 34.3 60.3 33.6 60.5 33.3 61.2 32.4 61.8 31.5 62.5 30.7 63.2 29.9 63.8 29.3 64.5 28.7 65.2 28.2 65.8 27.8 66.5 27.6 66.8 27.5 67.2 27.5 67.9 27.4 68.5 27.3 69.2 27.2 69.9 27.1 70.5 27.0 71.2 27.0 71.9 26.9 72.5 26.9 73.2 26.9 73.3 26.9 73.9 26.9 74.6 27.1 75.2 27.4 75.9 27.7 76.6 28.2 77.2 28.6 77.9 29.2 78.6 29.7 79.2 30.3 79.9 30.9 80.6 31.4 81.3 32.0 81.9 32.5 82.3 32.8 82.6 32.9 83.3 33.4 83.9 33.8 84.6 34.2 85.3 34.7 85.9 35.1 86.6 35.5 87.3 36.0 88.0 36.4 88.6 36.9 89.3 37.3 90.0 37.7 90.6 38.1 91.3 38.6 92.0 39.0 92.7 39.4 92.7 39.4 93.3 39.8 94.0 40.2 94.7 40.6 95.3 40.9 96.0 41.3 96.7 41.7 97.3 42.1 98.0 42.4 98.7 42.8 99.4 43.2 100.0 43.5 100.7 43.9 101.4 44.3 102.0 44.7 102.7 45.1 103.1 45.3 103.4 45.5 104.0 45.9 104.7 46.3 105.4 46.7 106.1 47.2 106.7 47.6 107.4 48.0 108.1 48.5 108.7 48.9 109.4 49.3 110.1 49.7 110.7 50.1 110.9 50.2 111.4 50.5 112.1 50.8 112.8 51.2 113.4 51.6 114.1 51.9 114.8 52.3 115.4 52.6 116.1 52.9 116.8 53.2 117.5 53.5 118.1 53.8 118.7 53.9 118.8 54.0 119.5 54.2 120.1 54.4 120.8 54.6 121.5 54.8 122.1 55.0 122.8 55.1 123.5 55.3 124.2 55.4 124.8 55.5 125.5 55.6 126.2 55.7 126.5 55.7 126.8 55.8 127.5 55.8 128.2 55.8 128.8 55.8 129.5 55.8 130.1 55.9 130.2 55.9 130.9 58.3 131.2 59.0 131.5 58.5 132.2 56.4 132.5 56.1 132.9 56.0 133.5 55.9 134.2 55.9 134.9 55.8 135.5 55.8 136.2 55.8 136.9 55.8 137.6 55.8 138.2 55.7 138.9 55.7 139.6 55.7 140.2 55.7 140.9 55.6 141.6 55.6 141.8 55.6 142.3 55.5 142.9 55.3 143.6 55.1 144.3 54.9 144.9 54.8 145.5 54.8 145.6 55.0 146.3 58.7 146.8 60.5 146.9 60.2 147.6 56.6 148.1 55.1 148.3 55.0 149.0 54.8 149.6 54.7 150.3 54.6 151.0 54.5 151.6 54.4 152.2 54.4 152.3 54.4 153.0 55.2 153.6 56.6 154.3 57.8 154.8 58.2 155.0 58.1 155.7 56.5 156.3 54.5 156.6 54.1 157.0 53.9 157.7 53.5 158.3 53.1 159.0 52.8 159.7 52.6 160.3 52.4 161.0 52.2 161.7 52.1 162.4 52.0 163.0 52.0 163.1 52.0 163.7 52.0 164.4 52.0 164.7 52.0 165.0 55.8 165.7 70.1 166.0 72.4 166.4 67.7 167.1 53.5 167.3 51.8 167.7 51.8 168.4 51.8 169.1 51.7 169.7 51.7 170.4 51.7 171.1 51.7 171.7 51.7 172.4 51.7 173.1 51.7 173.2 51.7 173.8 51.7 174.4 51.9 175.1 52.2 175.8 52.5 176.4 53.0 177.1 53.5 177.7 53.9 177.8 54.0 178.4 55.0 179.1 56.4 179.8 58.1 180.5 59.7 181.1 61.0 181.8 61.7 182.1 61.8 182.5 61.6 183.1 60.7 183.8 59.3 184.5 57.6 185.1 55.9 185.8 54.5 186.5 53.6 186.8 53.5 187.2 53.4 187.8 53.2 188.5 53.1 189.2 53.0 189.8 52.9 190.5 52.8 191.2 52.7 191.8 52.7 192.5 52.6 193.0 52.6 193.2 52.6 193.9 52.7 194.5 52.9 195.2 53.1 195.9 53.4 196.5 53.7 197.2 54.1 197.9 54.5 198.6 54.9 199.2 55.2 199.9 55.6 200.6 56.0 201.2 56.4 201.9 56.9 202.6 57.4 203.2 58.0 203.9 58.6 204.6 59.3 205.2 60.0 205.3 60.0 205.9 61.1 206.6 62.4 207.3 64.0 207.9 65.6 208.6 67.1 208.8 67.6 209.3 68.7 209.9 70.5 210.6 72.5 211.3 74.2 212.0 75.5 212.6 76.1 212.7 76.1 213.3 76.0 214.0 75.6 214.6 75.0 215.3 74.3 216.0 73.5 216.6 72.8 216.9 72.5 217.3 72.1 218.0 71.4 218.7 70.7 219.3 69.9 220.0 69.1" fill="none" stroke="#91e3cf" stroke-width="2.2" stroke-linejoin="round"/>
+                    <path d="M43 43L48.3 79.4 M161 46L166.0 69.4 M202 49L212.7 73.1" fill="none" stroke="#ffcf89"/>
+                    <g fill="#ffcf89" font-size="15" font-weight="700" text-anchor="middle">
+                      <text x="43" y="38">O₃</text><text x="160" y="41">O₂</text><text x="201" y="44">H₂O</text>
+                    </g>
+                    <g fill="#bdcecf" font-size="13" text-anchor="middle">
+                      <text x="33.0" y="112">0.25</text><text x="97.9" y="112">0.50</text><text x="162.9" y="112">0.75</text><text x="214.8" y="112">0.95</text>
+                      <text x="126" y="130">Wavelength (μm)</text>
+                      <text x="15" y="60" transform="rotate(-90 15 60)">Reflectance</text>
+                    </g>
+                  </svg>
+                  <span>Illustrative Earth-like spectrum</span>
+                </div>
+              </div>
+              <figcaption>Artist’s illustration of a rocky exoplanet.</figcaption>
+            </figure>
+            <figure class="hero-slide" hidden>
+              <img src="assets/research/pale-orange-dot-nasa.jpg" alt="A hazy Archean Earth glows orange against a star field" width="1440" height="810">
+              <figcaption><a href="https://astrobiology.nasa.gov/news/early-earth-warm-or-cold/">Early Earth as a pale orange dot</a> · NASA Goddard / Francis Reddy</figcaption>
+            </figure>
+            <figure class="hero-slide" hidden>
+              <img src="assets/research/k2-18b.jpg" alt="Artist’s impression of the sub-Neptune K2-18 b" width="1800" height="1013">
+              <figcaption><a href="https://science.nasa.gov/asset/webb/exoplanet-k2-18-b-illustration/">K2-18 b artist’s concept</a> · NASA, ESA, CSA, Joseph Olmsted (STScI)</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section research" id="research" tabindex="-1" aria-labelledby="research-title">
+      <div class="shell">
+        <div class="section-intro">
+          <div><p class="eyebrow dark">Our research</p><h2 id="research-title">From planetary processes to observable spectra.</h2></div>
+          <div class="research-intro-copy">
+            <p class="lead">A spectrum tells us how a planet interacts with light. Interpreting it means asking what the star, atmosphere, surface, and any biosphere could produce together. We combine climate, photochemistry, and radiative transfer models to test those explanations.</p>
+          </div>
+        </div>
+        <div class="research-grid">
+          <article>
+            <span>Atmospheres &amp; climate</span>
+            <h3>What keeps a planet habitable?</h3>
+            <p>We test how starlight, atmospheric composition, and surface conditions shape the climates of potentially habitable worlds and where liquid water might persist.</p>
+          </article>
+          <article>
+            <span>Planetary diversity</span>
+            <h3>What can lifeless worlds teach us?</h3>
+            <p>We model a range of planets, from lifeless rocky worlds to temperate sub-Neptunes, including possible Hycean worlds. Studying inhospitable climates helps us recognize conditions that could support life and signals that can arise without it.</p>
+          </article>
+          <article>
+            <span>Earth through time</span>
+            <h3>Would we recognize our own planet?</h3>
+            <p>Earth was inhabited long before its atmosphere resembled today’s. We model earlier climates and atmospheres to ask which signs of life a distant observer could have detected.</p>
+          </article>
+          <article>
+            <span>Atmospheric biosignatures</span>
+            <h3>When is a gas evidence for life?</h3>
+            <p>We ask when gases such as oxygen, methane, nitrous oxide, and methylated compounds could build up to detectable levels, and which nonbiological processes could produce similar signals.</p>
+          </article>
+          <article>
+            <span>Surface biosignatures</span>
+            <h3>Could life change a planet’s reflected light?</h3>
+            <p>We ask whether vegetation or microbial communities could leave detectable features in a planet’s reflected light, and how those features might be distinguished from minerals and other surface materials.</p>
+          </article>
+          <article>
+            <span>Technosignatures</span>
+            <h3>Could technology alter a planet’s light?</h3>
+            <p>We model how artificial greenhouse gases would appear in infrared spectra and ask how to distinguish them from naturally occurring gases.</p>
+          </article>
+        </div>
+        <div class="observations">
+          <p class="eyebrow">From Models to Observations</p>
+          <figure class="observation-panel" id="earth-as-an-exoplanet" aria-labelledby="telescope-title">
+            <h3 id="telescope-title">Earth as an Exoplanet</h3>
+            <p class="observation-intro"><strong>What should a telescope measure?</strong> We use modern Earth as a test case. Modeling how its spectrum changes with its atmosphere, viewing angle, and rotation helps us identify the wavelengths and spectral resolution that NASA’s planned <a href="https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/">Habitable Worlds Observatory</a> would need to characterize rocky planets and search for signs of life.</p>
+            <video controls preload="none" playsinline poster="assets/research/earth-spectrum-poster.jpg" width="1760" height="737" aria-label="Simulated rotating modern Earth and its changing reflected-light spectrum" aria-describedby="earth-video-caption" src="assets/research/earth-from-moon-spectrum.mp4"></video>
+            <figcaption>
+              <p id="earth-video-caption"><strong>Modern Earth as seen from the Moon, a stand-in for a distant exoplanet.</strong> This simulation shows how the reflected-light spectrum of the whole visible disk changes as Earth rotates and changes phase. Animation by Jacob Lustig-Yaeger. Modeled spectra by Eddie Schwieterman with the Virtual Planetary Laboratory team.</p>
+              <details>
+                <summary>Read the Earth spectrum animation description</summary>
+                <p>This silent, 42-second animation shows Earth rotating in an inset globe. The left plot shows the total reflected flux from the visible disk across wavelengths. The right plot builds a history of that flux for several wavelength bands.</p>
+                <p>At the beginning, the visible disk is mostly dark and the flux is low. As more of the illuminated hemisphere comes into view, the reflected spectrum brightens. Near the middle, flux peaks at visible wavelengths and is generally lower at longer wavelengths, with narrow absorption dips. As the illuminated portion recedes again, the flux falls across all bands. The traces in the right plot show how each band follows that broad rise and fall, with smaller variations along the way.</p>
+              </details>
+            </figcaption>
+          </figure>
+          <figure class="observation-panel" id="earth-history" aria-labelledby="earth-history-title">
+            <h3 id="earth-history-title">How Earth’s biosignatures changed over time</h3>
+            <a class="earth-history-plot" href="https://arxiv.org/html/2601.09766v1/Fig_1_Earth_spectra.png" aria-labelledby="earth-history-full-size" aria-describedby="earth-history-caption">
+              <img src="assets/research/earth-biosignatures-through-time.jpg" width="1377" height="838" loading="lazy" alt="Earth’s atmospheric history and modeled Archean, Proterozoic, and modern reflectance spectra">
+              <span id="earth-history-full-size">View full-size figure</span>
+            </a>
+            <figcaption>
+              <p id="earth-history-caption">The left panel tracks atmospheric gases over four billion years. Methane and carbon dioxide were more abundant early on, while oxygen and ozone increased later. The spectra on the right show how methane and haze could shape early Earth’s reflected light, how ozone could be visible when oxygen was still scarce, and how oxygen leaves stronger signatures on modern Earth.</p>
+              <p class="figure-credit">Figure by G. Arney, S. Domagal-Goldman, and T. B. Griswold (NASA Goddard) for the LUVOIR study.</p>
+              <details>
+                <summary>Additional figure credits, sources, and license</summary>
+                <p>The displayed version is from <a href="https://link.springer.com/article/10.1007/s11214-026-01265-y#Fig7">Spohn et al. (2026), Fig. 7</a> (<a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>).</p>
+                <p>The figure also appears in <a href="https://www.nationalacademies.org/read/26141/chapter/3">Astro2020, Fig. 1.1</a>. See <a href="https://aspbooks.org/a/volumes/article_details/?paper_id=41288">Arney et al. (2026), Fig. 1, in the HWO25 Proceedings</a> for how these spectra inform the search for life with the Habitable Worlds Observatory.</p>
+              </details>
+            </figcaption>
+          </figure>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section people-section" id="people" tabindex="-1" aria-labelledby="people-title">
+      <div class="shell">
+        <div class="section-intro light-intro">
+          <div><p class="eyebrow">People</p><h2 id="people-title">One group, many ways of reading a planet.</h2></div>
+          <p class="lead">Our team spans climate dynamics, atmospheric chemistry, spectroscopy, planetary evolution, biosignatures, and technosignatures.</p>
+        </div>
+
+        <article class="pi-card" id="principal-investigator">
+          <img src="assets/team/eddie-schwieterman.jpg" alt="Edward W. Schwieterman" width="915" height="790" loading="lazy">
+          <div class="pi-copy">
+            <p class="role">Principal investigator</p>
+            <h3><a href="https://eschwiet.github.io/">Edward W. Schwieterman</a></h3>
+            <p>Associate Professor of Astrobiology at the University of California, Riverside. Eddie studies planetary atmospheres, climate, photochemistry, remotely detectable biosignatures, and technosignatures.</p>
+            <div class="paper-highlight"><span>Highlight paper · 2024</span><a href="https://arxiv.org/abs/2404.15431">An Overview of Exoplanet Biosignatures</a></div>
+          </div>
+        </article>
+
+        <div class="role-heading"><h3 class="eyebrow">Postdoctoral researchers</h3></div>
+        <div class="people-grid">
+          <article class="person-card">
+            <img src="assets/team/samantha-gilbert-janizek.jpg" alt="Samantha Gilbert-Janizek" width="600" height="600" loading="lazy">
+            <div class="person-copy"><p class="role">Chancellor’s Postdoctoral Fellow</p><h4><a href="https://samgilbertjanizek.neocities.org/">Samantha Gilbert-Janizek</a></h4><p>Atmospheric retrieval modeling to infer the properties of rocky exoplanets from spectra and determine what future observatories need to measure.</p><div class="paper-highlight"><span>Highlight paper · 2026</span><a href="https://doi.org/10.3847/1538-4357/ae6647">The Effect of Spectral Resolution on Biosignature Detection via Reflected Light Observations of the Earth through Time</a></div></div>
+          </article>
+          <article class="person-card">
+            <img src="assets/team/aoshuang-ji.jpg" alt="Aoshuang Ji" width="700" height="667" loading="lazy">
+            <div class="person-copy"><p class="role">Postdoctoral researcher</p><h4><a href="https://aoshuangji.github.io/">Aoshuang Ji</a></h4><p>Atmospheric evolution and early-Earth photochemistry, including work on analog environments and methane isotopes.</p><div class="paper-highlight"><span>Highlight paper · 2024</span><a href="https://doi.org/10.1029/2023JD040610">A Correlated-k Parameterization for O<sub>2</sub> Photolysis</a></div></div>
+          </article>
+          <article class="person-card">
+            <img src="assets/team/vidya-venkatesan.jpg" alt="Vidya Venkatesan" width="385" height="512" loading="lazy">
+            <div class="person-copy"><p class="role">Cal-Bridge Postdoctoral Fellow</p><h4><a href="https://astrobiology.ucr.edu/team.html#:~:text=Vidya%20Venkatesan">Vidya Venkatesan</a></h4><p>Climate and habitability on cold and eccentric exoplanets, including how water and carbon-dioxide ice change a planet’s energy balance.</p><div class="paper-highlight"><span>Highlight paper · 2025</span><a href="https://doi.org/10.1089/ast.2023.0103">CO<sub>2</sub> Ice on Eccentric Extrasolar Planets</a></div></div>
+          </article>
+        </div>
+
+        <div class="role-heading"><h3 class="eyebrow">Graduate researchers</h3></div>
+        <div class="people-grid">
+          <article class="person-card">
+            <img src="assets/team/wynter-broussard.jpg" alt="Wynter Broussard" width="581" height="700" loading="lazy">
+            <div class="person-copy"><p class="role">PhD candidate</p><h4><a href="https://epsci.ucr.edu/grad-students#:~:text=Wynter%20Broussard">Wynter Broussard</a></h4><p>Exoplanet atmospheric chemistry and the molecular data needed to model temperate, anoxic planetary atmospheres accurately.</p><div class="paper-highlight"><span>Highlight paper · 2025</span><a href="https://doi.org/10.3847/1538-4357/adaaf0">Extended CO<sub>2</sub> Cross Sections in Anoxic Atmospheres</a></div></div>
+          </article>
+          <article class="person-card">
+            <img src="assets/team/celeste-hagee.jpg" alt="Celeste Hagee" width="700" height="525" loading="lazy">
+            <div class="person-copy"><p class="role">PhD student</p><h4><a href="https://www.celestehagee.com/top">Celeste Hagee</a></h4><p>Examines novel biosignatures, including methyl halides, and uses Bayesian models to test which atmospheric gases future direct-imaging missions could detect.</p><div class="paper-highlight"><span>Highlight paper · 2026</span><a href="https://doi.org/10.3847/1538-3881/ae3c81">BARBIE IV: Detecting CO<sub>2</sub> with HWO</a></div></div>
+          </article>
+          <article class="person-card">
+            <img src="assets/team/evan-sneed-portrait.jpg" alt="Evan Sneed" width="900" height="900" loading="lazy">
+            <div class="person-copy"><p class="role">PhD candidate</p><h4><a href="https://www.theneedforsneed.me/">Evan Sneed</a></h4><p>Studies the biogeochemistry of rocky planets in the habitable zone, using photochemical, climate, and ocean models to explore how their atmospheres evolve and what signs of life or technology might be detectable.</p><div class="paper-highlight"><span>Highlight paper · 2026</span><a href="https://doi.org/10.3847/1538-4357/aeb937">Ultraviolet-Driven Atmospheric Degeneracies on an Archean-Analog TRAPPIST-1 e</a></div></div>
+          </article>
+        </div>
+
+        <section class="former-members" id="former-members" aria-labelledby="former-title">
+          <h3 id="former-title">Former group members</h3>
+          <div class="former-grid">
+            <article>
+              <img class="former-portrait" src="assets/team/shami-tsai-personal.jpg" alt="Shang-Min Tsai" width="1800" height="2700" loading="lazy" data-portrait-source="https://shami-eeg.github.io/">
+              <h4><a href="https://shami-eeg.github.io/">Shang-Min (Shami) Tsai</a></h4>
+              <p>Assistant Research Fellow at the Academia Sinica Institute of Astronomy and Astrophysics.</p>
+              <div class="paper-highlight"><span>Highlight paper · 2024</span><a href="https://doi.org/10.3847/2041-8213/ad3801">Biogenic Sulfur Gases as Biosignatures on Temperate Sub-Neptune Waterworlds</a></div>
+            </article>
+            <article>
+              <img class="former-portrait" src="assets/team/daria-pidhorodetska.jpg" alt="Daria Pidhorodetska" width="1181" height="1537" loading="lazy" data-portrait-source="https://planetdaria.org/">
+              <h4><a href="https://planetdaria.org/">Daria Pidhorodetska</a></h4>
+              <p>Senior Research Scientist in NASA’s Astrophysics Division.</p>
+              <div class="paper-highlight"><span>Highlight paper · 2026</span><a href="https://doi.org/10.3847/1538-4357/ae9869">High-CO<sub>2</sub> Climates and Observables in the Outer Habitable Zone</a></div>
+            </article>
+            <article>
+              <img class="former-portrait" src="assets/team/michaela-leung-iowa-state.jpg" alt="Michaela Leung" width="1200" height="960" loading="lazy" data-portrait-source="https://www.physastro.iastate.edu/people/michaela-leung">
+              <h4><a href="https://www.physastro.iastate.edu/people/michaela-leung">Michaela Leung</a></h4>
+              <p>Assistant Teaching Professor of Physics and Astronomy at Iowa State University.</p>
+              <div class="paper-highlight"><span>Highlight paper · 2022</span><a href="https://doi.org/10.3847/1538-4357/ac8799">Alternative Methylated Biosignatures. I. Methyl Bromide, a Capstone Biosignature</a></div>
+            </article>
+          </div>
+        </section>
+
+        <aside class="caaw-band">
+          <a class="caaw-logo" href="https://astrobiology.ucr.edu/"><img src="assets/research/logo-caaw.png" alt="CAAW — Center for Astrobiology and Analog Worlds" width="500" height="231" loading="lazy"></a>
+          <div><p class="eyebrow dark">Across UCR</p><h3>Part of a wider UCR astrobiology community.</h3><p>Our group participates in UCR’s Center for Astrobiology and Analog Worlds, connecting exoplanet modeling with Solar System analogs, planetary materials, and the history of life on Earth.</p><a class="text-link" href="https://astrobiology.ucr.edu/team.html">Meet everyone at CAAW</a></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section collaborations-section" id="collaborations" tabindex="-1" aria-labelledby="collab-title">
+      <div class="shell">
+        <h2 id="collab-title">Research collaborations</h2>
+        <div class="collaboration-grid">
+          <article>
+            <a href="https://www.jhuapl.edu/destinations/missions/champs"><img src="assets/research/logo-champs.png" alt="" width="483" height="500"><h3>CHAMPs</h3></a>
+            <p>CHAMPs combines atmospheric models and telescope observations to study planets around M dwarfs, including TRAPPIST-1 e.</p>
+          </article>
+          <article>
+            <a href="https://webarchive.ucr.edu/altearths.ucr.edu/index.html"><img src="assets/research/logo-alternative-earths.png" alt="" width="387" height="373"><h3>Alternative Earths</h3></a>
+            <p>Alternative Earths uses Earth’s atmospheric history to test what telescopes could infer about life on distant worlds.</p>
+          </article>
+          <article>
+            <a href="https://www.seti.org/projects/vpl/"><img src="assets/research/logo-vpl.png" alt="" width="391" height="293"><h3>Virtual Planetary Laboratory</h3></a>
+            <p>Virtual Planetary Laboratory models potential signs of life and tests how observations could distinguish them from false positives.</p>
+          </article>
+        </div>
+        <p class="lead collaboration-note">We also work with laboratory scientists who measure how gases absorb light and how quickly they form and break down, and with field biologists who study how microbes shape the chemistry of Earth’s environments. Those measurements and observations help us model which signs of life could build up on distant worlds and what a telescope could detect.</p>
+      </div>
+    </section>
+
+    <section class="section papers-section" id="papers" tabindex="-1" aria-labelledby="papers-title">
+      <div class="shell papers-layout">
+        <div>
+          <h2 id="papers-title">Selected papers from the group</h2>
+          <p class="lead">Selected publications on what future telescopes can measure and how to interpret exoplanet spectra.</p>
+          <p><a class="text-link" href="https://scixplorer.org/search?p=1&amp;q=docs%28library%2FNoYucIJmRDqIOFGpGn71FQ%29&amp;sort=date+desc&amp;d=general">Browse the Schwieterman and Research Group Publications library in SciX</a></p>
+          <figure class="papers-figure">
+            <img src="assets/research/outer-habitable-zone.jpg" alt="Two illustrated planets, one frozen and one with an open ocean, beside a habitable-zone diagram and modeled reflectance spectra" width="2133" height="1283" loading="lazy">
+            <figcaption><strong>At the outer edge of the habitable zone.</strong> In this comparison, the modeled frozen planet reflects more light than the open-ocean planet across most of the plotted range (0.2–2 μm). Both spectra have absorption dips. Concept artwork by Sohail Wasif, UC Riverside. Modeled spectra from <a href="https://doi.org/10.3847/1538-4357/ae9869">Pidhorodetska et al. (2026)</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+          </figure>
+          <figure class="papers-figure">
+            <a href="assets/research/technosignatures.jpg">
+              <img src="assets/research/technosignatures.jpg" alt="View full-size illustration of a hypothetical planet with city lights, spacecraft, and technosignatures" width="2917" height="1497" loading="lazy">
+            </a>
+            <figcaption><strong>What technology might look like from afar.</strong> Three plots illustrate potential signals: atmospheric absorption by artificial molecules, a sharp optical peak from a laser, and radio power concentrated in a narrow band. Concept artwork by Sohail Wasif (UC Riverside), commissioned by Edward W. Schwieterman. <a href="https://doi.org/10.1016/j.actaastro.2022.05.040">Haqq-Misra et al. (2022), Fig. 1</a>, <cite>Searching for technosignatures in exoplanetary systems with current and future missions</cite>, <em>Acta Astronautica</em> 198, 194–207. <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0094576522002594-gr1_lrg.jpg">Publisher image</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+          </figure>
+        </div>
+        <ol class="paper-list" role="list">
+          <li><span>2026</span><div><a href="https://doi.org/10.3847/1538-4357/ae9869">High-CO<sub>2</sub> Climates and Observables in the Outer Habitable Zone</a><p>Pidhorodetska et al. · Climate states and telescope observables for cold, CO₂-rich rocky worlds.</p></div></li>
+          <li>
+            <span>2026</span>
+            <div>
+              <a href="https://doi.org/10.3847/1538-4357/aeb937">Ultraviolet-Driven Atmospheric Degeneracies on an Archean Analog of TRAPPIST-1 e</a>
+              <p>Sneed et al. · How uncertainty in the star’s ultraviolet spectrum affects the interpretation of potential biosignatures.</p>
+            </div>
+          </li>
+          <li><span>2025</span><div><a href="https://doi.org/10.3847/1538-4357/adaaf0">The Impact of Extended CO<sub>2</sub> Cross Sections on Temperate Anoxic Planet Atmospheres</a><p>Broussard et al. · How CO₂ absorption data affect atmospheric chemistry models.</p></div></li>
+          <li><span>2025</span><div><a href="https://doi.org/10.3847/2041-8213/adb558">Examining the Potential for Methyl Halide Accumulation and Detectability in Possible Hycean-type Atmospheres</a><p>Leung et al. · Methyl halides as candidate biosignatures in hydrogen-rich atmospheres.</p></div></li>
+          <li><span>2024</span><div><a href="https://doi.org/10.3847/2041-8213/ad3801">Biogenic Sulfur Gases as Biosignatures on Temperate Sub-Neptune Waterworlds</a><p>Tsai et al. · When sulfur gases could be detectable on temperate waterworlds.</p></div></li>
+          <li>
+            <span>2024</span>
+            <div>
+              <a href="https://doi.org/10.3847/1538-4357/ad4ce8">Artificial Greenhouse Gases as Exoplanet Technosignatures</a>
+              <p>Schwieterman et al. · How artificial greenhouse gases could appear in the infrared spectra of rocky exoplanets.</p>
+            </div>
+          </li>
+          <li>
+            <span>2018</span>
+            <div>
+              <a href="https://doi.org/10.1089/ast.2017.1729">Exoplanet Biosignatures: A Review of Remotely Detectable Signs of Life</a>
+              <p>Schwieterman et al. · A review of atmospheric, surface, and time-varying signs of life and how to assess them in planetary context.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section media-section" id="media" tabindex="-1" aria-labelledby="media-title">
+      <div class="shell">
+        <h2 id="media-title">In the Media</h2>
+        <ul class="media-grid" role="list">
+          <li>
+            <p class="media-source">The New York Times · <time datetime="2026-12-08">December 8, 2026</time></p>
+            <h3><a href="https://cnas.ucr.edu/media/2026/12/08/if-planet-has-life-it-may-be-close-enough-visit">If this planet has life, it may be close enough to visit</a></h3>
+            <p>Eddie Schwieterman explains how tidal locking on Proxima Centauri b could make day and night “places and not times.”</p>
+          </li>
+          <li>
+            <p class="media-source">Astrobites via AAS Nova · <time datetime="2026-11-24">November 24, 2026</time></p>
+            <h3><a href="https://aasnova.org/2026/11/24/know-thy-star-know-thy-life/">Know Thy Star, Know Thy Life</a></h3>
+            <p>Evan Sneed’s TRAPPIST-1 e study shows how uncertainty about a star’s ultraviolet radiation complicates the search for signs of life.</p>
+          </li>
+          <li>
+            <p class="media-source">Universe Today · <time datetime="2026-03-30">March 30, 2026</time></p>
+            <h3><a href="https://www.youtube.com/watch?v=M3KZgV-_kks">The Limits of the Habitable Worlds Observatory</a></h3>
+            <p>In this video interview, Celeste Hagee explains how her work on carbon dioxide informs what the planned observatory could measure in Earth-like atmospheres.</p>
+          </li>
+          <li>
+            <p class="media-source">UCR News · <time datetime="2025-03-13">March 13, 2025</time></p>
+            <h3><a href="https://news.ucr.edu/articles/2025/03/13/signs-alien-life-may-be-hiding-these-gases">Advancing the search for weird life on weird planets</a></h3>
+            <p>Michaela Leung’s study examines why methyl halides are worth looking for on planets with hydrogen-rich atmospheres.</p>
+          </li>
+          <li>
+            <p class="media-source">Niels Bohr Institute · <time datetime="2024-09-16">September 16, 2024</time> · Recorded research talk</p>
+            <h3><a href="https://video.ku.dk/video/104186290/edward-schwieterman-challenges-for">Challenges for advanced life in the habitable zone</a></h3>
+            <p>In this recorded talk, Eddie Schwieterman presents models of how atmospheric chemistry could limit where complex life can thrive.</p>
+          </li>
+          <li>
+            <p class="media-source">UCR News · <time datetime="2024-06-25">June 25, 2024</time></p>
+            <h3><a href="https://news.ucr.edu/articles/2024/06/25/telltale-greenhouse-gases-could-signal-alien-activity">Telltale greenhouse gases could signal alien activity</a></h3>
+            <p>Eddie Schwieterman and collaborators modeled how artificial greenhouse gases could reveal deliberate changes to a planet’s climate.</p>
+          </li>
+          <li>
+            <p class="media-source">UCR News · <time datetime="2024-05-02">May 2, 2024</time></p>
+            <h3><a href="https://news.ucr.edu/articles/2024/05/02/webb-telescope-probably-didnt-find-life-exoplanet-yet">Webb telescope probably didn’t find life on an exoplanet — yet</a></h3>
+            <p>Shang-Min Tsai’s team modeled whether Webb could detect sulfur gases such as dimethyl sulfide on a temperate sub-Neptune like K2-18 b.</p>
+          </li>
+          <li>
+            <p class="media-source">Space.com · <time datetime="2022-11-08">November 8, 2022</time></p>
+            <h3><a href="https://www.space.com/james-webb-space-telescope-laughing-gas-nitrous-oxide-alien-life">James Webb Space Telescope could search for ‘laughing gas’ to find alien life</a></h3>
+            <p>Eddie Schwieterman, Daria Pidhorodetska, and collaborators explored when nitrous oxide, also known as laughing gas, could build up to detectable levels on another planet.</p>
+          </li>
+          <li>
+            <p class="media-source">UCR News · <time datetime="2018-06-25">June 25, 2018</time></p>
+            <h3><a href="https://news.ucr.edu/articles/2018/06/25/ucr-team-among-scientists-developing-guidebook-finding-life-beyond-earth">UCR team among scientists developing guidebook for finding life beyond Earth</a></h3>
+            <p>The 2018 biosignatures review draws on Earth’s history to guide the search for life and inform the design of future observatories.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="join" id="join" tabindex="-1" aria-labelledby="graduate-title">
+      <div class="shell join-grid">
+        <div class="graduate-heading">
+          <div><p class="eyebrow">Join us</p><h2 id="graduate-title">Graduate opportunities</h2></div>
+        </div>
+        <div><p>Fall 2027 PhD applications are in review. Check back here for news about possible positions for a Fall 2028 start.</p><div class="join-links"><a href="mailto:eschwiet@ucr.edu">Email Eddie</a><a href="https://epsci.ucr.edu/grad_programs">Graduate program</a><a href="https://epsci.ucr.edu/">Department</a></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div class="shell footer-row">
+      <a class="footer-logo" href="#top">
+        <picture>
+          <source media="print" srcset="assets/research/pals-teal-on-light-no-nickname.webp">
+          <img src="assets/research/pals-cream-on-dark-no-nickname.webp" alt="PALs, Planetary Astrobiology Lab" width="1120" height="374" loading="lazy">
+        </picture>
+      </a>
+      <div><p>Schwieterman Lab · <a href="https://www.ucr.edu/">University of California, Riverside</a></p><p><a href="accessibility.html">Accessibility</a></p></div>
+    </div>
+  </footer>
+  <script>
+    const siteHeader = document.querySelector(".site-header");
+    const sectionMenu = siteHeader.querySelector(".section-menu");
+    const sectionMenuToggle = sectionMenu.querySelector("summary");
+
+    function updateHeaderOffset() {
+      document.documentElement.style.setProperty("--header-height", `${siteHeader.offsetHeight}px`);
+    }
+
+    updateHeaderOffset();
+    new ResizeObserver(updateHeaderOffset).observe(siteHeader);
+
+    sectionMenu.addEventListener("click", (event) => {
+      const link = event.target.closest("a[href^='#']");
+      if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      sectionMenu.open = false;
+      const destination = document.getElementById(link.hash.slice(1));
+      requestAnimationFrame(() => destination.focus({ preventScroll: true }));
+    });
+
+    sectionMenu.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || !sectionMenu.open) return;
+      event.preventDefault();
+      sectionMenu.open = false;
+      sectionMenuToggle.focus();
+    });
+
+    document.addEventListener("pointerdown", (event) => {
+      if (sectionMenu.open && !sectionMenu.contains(event.target)) sectionMenu.open = false;
+    });
+  </script>
+</body>
+</html>
