@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://astropals.space/sitemap.xml
