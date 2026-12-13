@@ -281,3 +281,34 @@ html {
     width: min(100%, 15rem);
   }
 }
+
+.hero-slideshow--paired .slide-controls {
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+
+.hero-slideshow--paired .slide-direction {
+  min-width: 44px;
+  padding-inline: .5rem;
+  border-radius: .4rem;
+  font-size: 1.15rem;
+}
+
+.hero-slideshow--paired .slide-count {
+  min-width: 3rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: .85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-slideshow--paired .slide-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

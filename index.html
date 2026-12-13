@@ -8,8 +8,8 @@
   <title>Planetary Astrobiology Lab | Exoplanets and Astrobiology at UC Riverside</title>
   <link rel="stylesheet" href="schwieterman-lab-v2.css">
   <link rel="stylesheet" href="schwieterman-lab-v3.css">
-  <link rel="stylesheet" href="schwieterman-lab-v4.css?v=paired-spectra">
-  <script src="schwieterman-lab-v3.js?v=paired-spectra" defer></script>
+  <link rel="stylesheet" href="schwieterman-lab-v4.css?v=slideshow-controls">
+  <script src="schwieterman-lab-v3.js?v=slideshow-controls" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -83,8 +83,12 @@
           </div>
         </div>
         <div id="planet-illustrations" class="hero-slideshow hero-slideshow--paired" role="group" aria-label="Planet illustrations">
-          <div class="slide-controls" hidden>
-            <button type="button" class="slide-motion">Pause slideshow</button>
+          <div class="slide-controls" role="group" aria-label="Planet slideshow controls" hidden>
+            <button type="button" class="slide-motion" aria-label="Pause automatic rotation">Pause</button>
+            <button type="button" class="slide-direction" data-slide-prev aria-label="Previous image and spectrum">←</button>
+            <span class="slide-count">1 of 3</span>
+            <button type="button" class="slide-direction" data-slide-next aria-label="Next image and spectrum">→</button>
+            <span class="slide-status" role="status"></span>
           </div>
           <div class="slides" aria-live="off">
             <figure class="hero-slide">

@@ -3,6 +3,10 @@ const stages = Array.from(slideshow.querySelectorAll(".slides"));
 const slideGroups = stages.map((stage) => Array.from(stage.querySelectorAll(".hero-slide")));
 const controls = slideshow.querySelector(".slide-controls");
 const motionButton = controls.querySelector(".slide-motion");
+const previousButton = controls.querySelector("[data-slide-prev]");
+const nextButton = controls.querySelector("[data-slide-next]");
+const slideCount = controls.querySelector(".slide-count");
+const slideStatus = controls.querySelector(".slide-status");
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const hoverAvailable = matchMedia("(hover: hover)");
 const slideDelay = 7000;
@@ -12,6 +16,7 @@ let timer;
 
 function showSlide(index) {
   currentSlide = (index + slideGroups[0].length) % slideGroups[0].length;
+  if (slideCount) slideCount.textContent = (currentSlide + 1) + " of " + slideGroups[0].length;
   for (const group of slideGroups) {
     group.forEach((slide, position) => {
       const active = position === currentSlide;
@@ -27,7 +32,7 @@ function scheduleNext() {
   const interacting = stages.some((panel) =>
     panel.matches(":focus-within") || (hoverAvailable.matches && panel.matches(":hover"))
   );
-  if (!playing || document.hidden || interacting) return;
+  if (!playing || document.hidden || interacting || controls.querySelector(":focus-visible")) return;
   timer = setTimeout(() => {
     showSlide(currentSlide + 1);
     scheduleNext();
@@ -35,9 +40,33 @@ function scheduleNext() {
 }
 
 function updatePlayback() {
-  motionButton.textContent = playing ? "Pause slideshow" : "Play slideshow";
-  stages[0].setAttribute("aria-live", playing ? "off" : "polite");
+  const label = playing ? "Pause" : "Play";
+  motionButton.textContent = label;
+  motionButton.setAttribute("aria-label", label + " automatic rotation");
+  stages[0].setAttribute("aria-live", (slideStatus || playing) ? "off" : "polite");
   scheduleNext();
+}
+
+function moveSlide(delta) {
+  showSlide(currentSlide + delta);
+  if (slideStatus) {
+    const caption = slideGroups[0][currentSlide].querySelector("figcaption");
+    slideStatus.textContent = "Image " + slideCount.textContent + ". " + caption.textContent.trim();
+  }
+  scheduleNext();
+}
+
+previousButton?.addEventListener("click", () => moveSlide(-1));
+nextButton?.addEventListener("click", () => moveSlide(1));
+
+if (previousButton && nextButton) {
+  controls.addEventListener("keydown", (event) => {
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    event.preventDefault();
+    moveSlide(event.key === "ArrowLeft" ? -1 : 1);
+  });
+  controls.addEventListener("focusin", scheduleNext);
+  controls.addEventListener("focusout", () => setTimeout(scheduleNext, 0));
 }
 
 motionButton.addEventListener("click", () => {
