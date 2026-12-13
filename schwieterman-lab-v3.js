@@ -1,6 +1,8 @@
 const slideshow = document.querySelector(".hero-slideshow");
 const stages = Array.from(slideshow.querySelectorAll(".slides"));
 const slideGroups = stages.map((stage) => Array.from(stage.querySelectorAll(".hero-slide")));
+const instrumentStage = slideshow.querySelector(".instrument-stage");
+const instruments = [...instrumentStage.querySelectorAll("[data-instrument]")];
 const controls = slideshow.querySelector(".slide-controls");
 const motionButton = controls.querySelector(".slide-motion");
 const previousButton = controls.querySelector("[data-slide-prev]");
@@ -17,6 +19,10 @@ let timer;
 function showSlide(index) {
   currentSlide = (index + slideGroups[0].length) % slideGroups[0].length;
   if (slideCount) slideCount.textContent = (currentSlide + 1) + " of " + slideGroups[0].length;
+  slideshow.dataset.mode = currentSlide < 3 ? "reflectance" : "transmission";
+  for (const instrument of instruments) {
+    instrument.hidden = instrument.dataset.instrument !== slideshow.dataset.mode;
+  }
   for (const group of slideGroups) {
     group.forEach((slide, position) => {
       const active = position === currentSlide;
@@ -29,7 +35,7 @@ function showSlide(index) {
 
 function scheduleNext() {
   clearTimeout(timer);
-  const interacting = stages.some((panel) =>
+  const interacting = [...stages, instrumentStage].some((panel) =>
     panel.matches(":focus-within") || (hoverAvailable.matches && panel.matches(":hover"))
   );
   if (!playing || document.hidden || interacting || controls.querySelector(":focus-visible")) return;
@@ -51,7 +57,8 @@ function moveSlide(delta) {
   showSlide(currentSlide + delta);
   if (slideStatus) {
     const caption = slideGroups[0][currentSlide].querySelector("figcaption");
-    slideStatus.textContent = "Image " + slideCount.textContent + ". " + caption.textContent.trim();
+    const mode = slideshow.dataset.mode === "reflectance" ? "HWO reflectance" : "JWST transmission";
+    slideStatus.textContent = "Image " + slideCount.textContent + ". " + caption.textContent.trim() + ". " + mode + ".";
   }
   scheduleNext();
 }
@@ -77,7 +84,7 @@ reducedMotion.addEventListener("change", () => {
   if (reducedMotion.matches) playing = false;
   updatePlayback();
 });
-for (const panel of stages) {
+for (const panel of [...stages, instrumentStage]) {
   panel.addEventListener("mouseenter", scheduleNext);
   panel.addEventListener("mouseleave", scheduleNext);
   panel.addEventListener("focusin", scheduleNext);

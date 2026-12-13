@@ -221,6 +221,19 @@ html {
   align-items: start;
 }
 
+.hero-slideshow--paired > .slides .hero-slide > img {
+  aspect-ratio: 16 / 9;
+}
+
+.hero-observation .instrument-stage {
+  display: grid;
+  align-content: center;
+}
+
+.instrument-stage > div { grid-area: 1 / 1; }
+.instrument-stage > div[hidden] { display: block; visibility: hidden; }
+.instrument-stage img { display: block; margin: 0 auto .25rem; }
+
 .hero-slideshow--paired .slides.is-ready .hero-slide:not(.is-active) figcaption {
   visibility: hidden;
 }
@@ -257,19 +270,12 @@ html {
     gap: .5rem;
   }
 
-  .hero-slideshow--paired > .hero-observation > div:first-child {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+  .hero-observation .instrument-stage {
     font-size: .78rem;
     line-height: 1.4;
   }
 
-  .hero-slideshow--paired > .hero-observation > div:first-child > img {
-    height: auto;
-    max-height: 5.5rem;
-    margin-bottom: .25rem;
-  }
+  .instrument-stage img { height: 5.5rem; }
 }
 
 @media (max-width: 22rem) {
