@@ -226,7 +226,7 @@
           <figure class="observation-panel" id="earth-as-an-exoplanet" aria-labelledby="telescope-title">
             <h3 id="telescope-title">Earth as an Exoplanet</h3>
             <p class="observation-intro"><strong>What should a telescope measure?</strong> We use modern Earth as a test case. Modeling how its spectrum changes with its atmosphere, viewing angle, and rotation helps us identify the wavelengths and spectral resolution that NASA’s planned <a href="https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/">Habitable Worlds Observatory</a> would need to characterize rocky planets and search for signs of life.</p>
-            <video controls preload="none" playsinline poster="assets/research/earth-spectrum-poster.jpg" width="1760" height="737" aria-label="Simulated rotating modern Earth and its changing reflected-light spectrum" aria-describedby="earth-video-caption" src="assets/research/earth-from-moon-spectrum.mp4"></video>
+            <video controls muted preload="none" playsinline poster="assets/research/earth-spectrum-poster.jpg" width="1760" height="737" aria-label="Simulated rotating modern Earth and its changing reflected-light spectrum" aria-describedby="earth-video-caption" src="assets/research/earth-from-moon-spectrum.mp4"></video>
             <figcaption>
               <p id="earth-video-caption"><strong>Modern Earth as seen from the Moon, a stand-in for a distant exoplanet.</strong> This simulation shows how the reflected-light spectrum of the whole visible disk changes as Earth rotates and changes phase. Animation by Jacob Lustig-Yaeger. Modeled spectra by Eddie Schwieterman with the Virtual Planetary Laboratory team.</p>
               <details>
@@ -480,6 +480,25 @@
     </div>
   </footer>
   <script>
+    const earthVideo = document.querySelector("#earth-as-an-exoplanet video");
+    const preferReducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+
+    if (earthVideo && "IntersectionObserver" in window && !preferReducedMotion.matches) {
+      const videoObserver = new IntersectionObserver(([entry], observer) => {
+        if (!entry.isIntersecting || entry.intersectionRatio < 0.5) return;
+
+        observer.disconnect();
+        if (!preferReducedMotion.matches && earthVideo.paused && earthVideo.currentTime === 0) {
+          // Native controls remain available if the browser blocks autoplay.
+          earthVideo.play().catch(() => {});
+        }
+      }, { threshold: 0.5 });
+
+      // Manual playback takes precedence, even before the video is halfway visible.
+      earthVideo.addEventListener("play", () => videoObserver.disconnect(), { once: true });
+      videoObserver.observe(earthVideo);
+    }
+
     const siteHeader = document.querySelector(".site-header");
     const sectionMenu = siteHeader.querySelector(".section-menu");
     const sectionMenuToggle = sectionMenu.querySelector("summary");
