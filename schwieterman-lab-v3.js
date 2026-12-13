@@ -9,7 +9,7 @@ const slideCount = controls.querySelector(".slide-count");
 const slideStatus = controls.querySelector(".slide-status");
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const hoverAvailable = matchMedia("(hover: hover)");
-const slideDelay = 7000;
+const slideDelay = 3000;
 let currentSlide = 0;
 let playing = !reducedMotion.matches;
 let timer;
