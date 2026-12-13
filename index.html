@@ -8,8 +8,8 @@
   <title>Planetary Astrobiology Lab | Exoplanets and Astrobiology at UC Riverside</title>
   <link rel="stylesheet" href="schwieterman-lab-v2.css">
   <link rel="stylesheet" href="schwieterman-lab-v3.css">
-  <link rel="stylesheet" href="schwieterman-lab-v4.css">
-  <script src="schwieterman-lab-v3.js" defer></script>
+  <link rel="stylesheet" href="schwieterman-lab-v4.css?v=paired-spectra">
+  <script src="schwieterman-lab-v3.js?v=paired-spectra" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -82,7 +82,7 @@
             <a class="button button-ghost" href="#people">Meet the group</a>
           </div>
         </div>
-        <div class="hero-slideshow" role="group" aria-label="Planet illustrations">
+        <div id="planet-illustrations" class="hero-slideshow hero-slideshow--paired" role="group" aria-label="Planet illustrations">
           <div class="slide-controls" hidden>
             <button type="button" class="slide-motion">Pause slideshow</button>
           </div>
@@ -111,17 +111,29 @@
               <circle cx="302" cy="234" r="152" stroke="url(#rim)" stroke-width="2.6" fill="none"/><circle cx="302" cy="234" r="155.5" stroke="url(#rim)" stroke-opacity=".25" fill="none"/>
               <path d="M78 342c74 1 210-30 333-98 66-36 101-64 114-96" stroke="#a7e4dd" stroke-opacity=".45" fill="none" stroke-dasharray="2 4"/><circle cx="487" cy="188" r="4.4" fill="#ffce88"/><circle cx="487" cy="188" r="8.5" fill="none" stroke="#ffce88" stroke-opacity=".42"/>
               </svg>
-              <div class="hero-observation">
-                <div>
-                  <img src="assets/research/hwo-concept.png" width="1100" height="760" alt="Concept rendering of a space telescope with a segmented mirror and solar arrays">
-                  <a href="https://science.nasa.gov/svs/habitable-worlds-observatory-hwo-animations-and-stills/">HWO concept</a>
-                  <span>NASA SVS / Jonathan North</span>
-                </div>
-                <div>
-                  <svg class="earth-schematic" viewBox="0 0 232 134" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="hero-spectrum-title hero-spectrum-desc">
+              <figcaption>Artist’s illustration of a rocky exoplanet.</figcaption>
+            </figure>
+            <figure class="hero-slide" hidden>
+              <img src="assets/research/pale-orange-dot-nasa.jpg" alt="A hazy Archean Earth glows orange against a star field" width="1440" height="810">
+              <figcaption><a href="https://astrobiology.nasa.gov/news/early-earth-warm-or-cold/">Early Earth as a pale orange dot</a> · NASA Goddard / Francis Reddy</figcaption>
+            </figure>
+            <figure class="hero-slide" hidden>
+              <img src="assets/research/k2-18b.jpg" alt="Artist’s impression of the sub-Neptune K2-18 b" width="1800" height="1013">
+              <figcaption><a href="https://science.nasa.gov/asset/webb/exoplanet-k2-18-b-illustration/">K2-18 b artist’s concept</a> · NASA, ESA, CSA, Joseph Olmsted (STScI)</figcaption>
+            </figure>
+          </div>
+          <div class="hero-observation">
+            <div>
+              <img src="assets/research/hwo-concept.png" width="1100" height="760" alt="Concept rendering of a space telescope with a segmented mirror and solar arrays">
+              <a href="https://science.nasa.gov/svs/habitable-worlds-observatory-hwo-animations-and-stills/">HWO concept</a>
+              <span>NASA SVS / Jonathan North</span>
+            </div>
+            <div class="slides spectrum-slides" aria-label="Model spectra" aria-live="off">
+              <figure class="hero-slide">
+                <svg class="earth-schematic" viewBox="0 0 232 134" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="hero-spectrum-title hero-spectrum-desc">
                     <title id="hero-spectrum-title">Illustrative Earth-like reflected-light spectrum with ozone</title>
                     <desc id="hero-spectrum-desc">The curve from 0.25 to 0.97 micrometers shows strong near-ultraviolet absorption from ozone in the Hartley band, recovering gradually through the Huggins bands. Labels also mark oxygen at 0.762 and water vapor near 0.94 micrometers.</desc>
-                    <path d="M33 20H59V96H33Z" fill="#80a9dd" opacity=".15"/>
+                    <path d="M33 20H72V96H33Z" fill="#80a9dd" opacity=".15"/>
                     <path d="M33 45h187 M33 71h187" fill="none" stroke="#345263"/>
                     <path d="M33 20v76h187 M33.0 96v4 M97.9 96v4 M162.9 96v4 M214.8 96v4" fill="none" stroke="#7b98aa"/>
                     <path d="M33.0 93.1 33.7 93.1 34.3 93.1 35.0 93.0 35.7 93.0 36.4 93.0 37.0 93.0 37.7 92.9 38.2 92.9 38.4 92.9 39.0 92.8 39.7 92.8 40.4 92.7 41.0 92.6 41.7 92.5 42.4 92.4 43.1 92.2 43.4 92.1 43.7 91.9 44.4 91.3 45.1 90.4 45.7 89.2 46.4 87.9 46.5 87.7 47.1 86.4 47.7 84.4 48.4 82.1 49.1 79.5 49.8 76.7 49.9 76.1 50.4 73.4 51.1 69.4 51.8 65.1 52.4 60.9 53.0 57.9 53.1 57.3 53.8 54.0 54.4 50.9 55.1 48.0 55.8 45.4 56.4 43.4 56.5 43.1 57.1 41.0 57.8 39.0 58.5 37.2 59.1 35.6 59.8 34.3 60.3 33.6 60.5 33.3 61.2 32.4 61.8 31.5 62.5 30.7 63.2 29.9 63.8 29.3 64.5 28.7 65.2 28.2 65.8 27.8 66.5 27.6 66.8 27.5 67.2 27.5 67.9 27.4 68.5 27.3 69.2 27.2 69.9 27.1 70.5 27.0 71.2 27.0 71.9 26.9 72.5 26.9 73.2 26.9 73.3 26.9 73.9 26.9 74.6 27.1 75.2 27.4 75.9 27.7 76.6 28.2 77.2 28.6 77.9 29.2 78.6 29.7 79.2 30.3 79.9 30.9 80.6 31.4 81.3 32.0 81.9 32.5 82.3 32.8 82.6 32.9 83.3 33.4 83.9 33.8 84.6 34.2 85.3 34.7 85.9 35.1 86.6 35.5 87.3 36.0 88.0 36.4 88.6 36.9 89.3 37.3 90.0 37.7 90.6 38.1 91.3 38.6 92.0 39.0 92.7 39.4 92.7 39.4 93.3 39.8 94.0 40.2 94.7 40.6 95.3 40.9 96.0 41.3 96.7 41.7 97.3 42.1 98.0 42.4 98.7 42.8 99.4 43.2 100.0 43.5 100.7 43.9 101.4 44.3 102.0 44.7 102.7 45.1 103.1 45.3 103.4 45.5 104.0 45.9 104.7 46.3 105.4 46.7 106.1 47.2 106.7 47.6 107.4 48.0 108.1 48.5 108.7 48.9 109.4 49.3 110.1 49.7 110.7 50.1 110.9 50.2 111.4 50.5 112.1 50.8 112.8 51.2 113.4 51.6 114.1 51.9 114.8 52.3 115.4 52.6 116.1 52.9 116.8 53.2 117.5 53.5 118.1 53.8 118.7 53.9 118.8 54.0 119.5 54.2 120.1 54.4 120.8 54.6 121.5 54.8 122.1 55.0 122.8 55.1 123.5 55.3 124.2 55.4 124.8 55.5 125.5 55.6 126.2 55.7 126.5 55.7 126.8 55.8 127.5 55.8 128.2 55.8 128.8 55.8 129.5 55.8 130.1 55.9 130.2 55.9 130.9 58.3 131.2 59.0 131.5 58.5 132.2 56.4 132.5 56.1 132.9 56.0 133.5 55.9 134.2 55.9 134.9 55.8 135.5 55.8 136.2 55.8 136.9 55.8 137.6 55.8 138.2 55.7 138.9 55.7 139.6 55.7 140.2 55.7 140.9 55.6 141.6 55.6 141.8 55.6 142.3 55.5 142.9 55.3 143.6 55.1 144.3 54.9 144.9 54.8 145.5 54.8 145.6 55.0 146.3 58.7 146.8 60.5 146.9 60.2 147.6 56.6 148.1 55.1 148.3 55.0 149.0 54.8 149.6 54.7 150.3 54.6 151.0 54.5 151.6 54.4 152.2 54.4 152.3 54.4 153.0 55.2 153.6 56.6 154.3 57.8 154.8 58.2 155.0 58.1 155.7 56.5 156.3 54.5 156.6 54.1 157.0 53.9 157.7 53.5 158.3 53.1 159.0 52.8 159.7 52.6 160.3 52.4 161.0 52.2 161.7 52.1 162.4 52.0 163.0 52.0 163.1 52.0 163.7 52.0 164.4 52.0 164.7 52.0 165.0 55.8 165.7 70.1 166.0 72.4 166.4 67.7 167.1 53.5 167.3 51.8 167.7 51.8 168.4 51.8 169.1 51.7 169.7 51.7 170.4 51.7 171.1 51.7 171.7 51.7 172.4 51.7 173.1 51.7 173.2 51.7 173.8 51.7 174.4 51.9 175.1 52.2 175.8 52.5 176.4 53.0 177.1 53.5 177.7 53.9 177.8 54.0 178.4 55.0 179.1 56.4 179.8 58.1 180.5 59.7 181.1 61.0 181.8 61.7 182.1 61.8 182.5 61.6 183.1 60.7 183.8 59.3 184.5 57.6 185.1 55.9 185.8 54.5 186.5 53.6 186.8 53.5 187.2 53.4 187.8 53.2 188.5 53.1 189.2 53.0 189.8 52.9 190.5 52.8 191.2 52.7 191.8 52.7 192.5 52.6 193.0 52.6 193.2 52.6 193.9 52.7 194.5 52.9 195.2 53.1 195.9 53.4 196.5 53.7 197.2 54.1 197.9 54.5 198.6 54.9 199.2 55.2 199.9 55.6 200.6 56.0 201.2 56.4 201.9 56.9 202.6 57.4 203.2 58.0 203.9 58.6 204.6 59.3 205.2 60.0 205.3 60.0 205.9 61.1 206.6 62.4 207.3 64.0 207.9 65.6 208.6 67.1 208.8 67.6 209.3 68.7 209.9 70.5 210.6 72.5 211.3 74.2 212.0 75.5 212.6 76.1 212.7 76.1 213.3 76.0 214.0 75.6 214.6 75.0 215.3 74.3 216.0 73.5 216.6 72.8 216.9 72.5 217.3 72.1 218.0 71.4 218.7 70.7 219.3 69.9 220.0 69.1" fill="none" stroke="#91e3cf" stroke-width="2.2" stroke-linejoin="round"/>
@@ -135,19 +147,53 @@
                       <text x="15" y="60" transform="rotate(-90 15 60)">Reflectance</text>
                     </g>
                   </svg>
-                  <span>Illustrative Earth-like spectrum</span>
-                </div>
-              </div>
-              <figcaption>Artist’s illustration of a rocky exoplanet.</figcaption>
-            </figure>
-            <figure class="hero-slide" hidden>
-              <img src="assets/research/pale-orange-dot-nasa.jpg" alt="A hazy Archean Earth glows orange against a star field" width="1440" height="810">
-              <figcaption><a href="https://astrobiology.nasa.gov/news/early-earth-warm-or-cold/">Early Earth as a pale orange dot</a> · NASA Goddard / Francis Reddy</figcaption>
-            </figure>
-            <figure class="hero-slide" hidden>
-              <img src="assets/research/k2-18b.jpg" alt="Artist’s impression of the sub-Neptune K2-18 b" width="1800" height="1013">
-              <figcaption><a href="https://science.nasa.gov/asset/webb/exoplanet-k2-18-b-illustration/">K2-18 b artist’s concept</a> · NASA, ESA, CSA, Joseph Olmsted (STScI)</figcaption>
-            </figure>
+                <figcaption>Illustrative Earth-like spectrum</figcaption>
+              </figure>
+              <figure class="hero-slide" hidden>
+                <svg class="earth-schematic" viewBox="0 0 232 134" role="img" aria-labelledby="hero-archean-spectrum-title hero-archean-spectrum-desc">
+                  <title id="hero-archean-spectrum-title">Hazy Archean Earth reflectance model</title>
+                  <desc id="hero-archean-spectrum-desc">Model spectrum from Arney et al. (2016). Shading marks the near-ultraviolet haze absorption from 0.25 to 0.40 micrometers. Methane is marked near 0.89 micrometers and water vapor near 0.94 micrometers.</desc>
+                  <path d="M33 20H72V96H33Z" fill="#ffbd84" opacity=".14"/>
+                  <path d="M33 45h187 M33 71h187" fill="none" stroke="#345263"/>
+                  <path d="M33 20v76h187 M33 96v4 M97.9 96v4 M162.9 96v4 M214.8 96v4" fill="none" stroke="#7b98aa"/>
+                  <path d="M33.0,78.9 33.7,78.9 34.3,78.8 35.0,78.7 35.7,78.5 36.4,78.2 37.0,78.0 37.7,77.9 38.2,77.7 38.4,77.6 39.0,77.4 39.7,77.1 40.4,76.9 41.0,76.8 41.7,76.5 42.4,76.3 43.1,75.9 43.4,75.8 43.7,75.7 44.4,75.5 45.1,75.4 45.7,75.2 46.4,75.1 46.5,75.1 47.1,75.0 47.7,74.8 48.4,74.5 49.1,74.3 49.8,74.2 49.9,74.1 50.4,74.0 51.1,73.8 51.8,73.6 52.4,73.5 53.0,73.2 53.1,72.9 53.8,72.8 54.4,72.5 55.1,72.3 55.8,72.0 56.4,71.7 56.5,71.5 57.1,71.3 57.8,71.0 58.5,70.7 59.1,70.4 59.8,70.1 60.3,69.8 60.5,69.6 61.2,69.2 61.8,68.8 62.5,68.3 63.2,67.9 63.8,67.6 64.5,67.1 65.2,66.6 65.8,66.1 66.5,65.7 66.8,65.5 67.2,65.1 67.9,64.6 68.5,64.1 69.2,63.6 69.9,63.0 70.5,62.5 71.2,61.9 71.9,61.4 72.5,60.7 73.2,60.2 73.3,59.9 73.9,59.3 74.6,58.8 75.2,58.2 75.9,57.4 76.6,56.8 77.2,56.2 77.9,55.7 78.6,55.3 79.2,55.0 79.9,54.6 80.6,54.2 81.3,53.8 81.9,53.5 82.3,53.2 82.6,52.9 83.3,52.6 83.9,52.3 84.6,51.9 85.3,51.5 85.9,51.1 86.6,50.8 87.3,50.4 88.0,49.9 88.6,49.5 89.3,49.1 90.0,48.7 90.6,48.3 91.3,48.1 92.0,48.1 92.7,46.9 92.7,46.9 93.3,46.6 94.0,46.1 94.7,45.6 95.3,45.2 96.0,44.8 96.7,44.3 97.3,44.1 98.0,43.7 98.7,43.5 99.4,43.2 100.0,43.0 100.7,42.7 101.4,42.4 102.0,42.1 102.7,41.8 103.1,41.7 103.4,41.6 104.0,41.3 104.7,41.0 105.4,40.7 106.1,40.4 106.7,40.1 107.4,39.8 108.1,39.5 108.7,39.4 109.4,39.2 110.1,38.7 110.7,38.3 110.9,38.0 111.4,37.8 112.1,37.5 112.8,37.2 113.4,36.9 114.1,36.8 114.8,36.7 115.4,36.6 116.1,36.5 116.8,36.4 117.5,36.3 118.1,36.2 118.7,36.1 118.8,36.0 119.5,35.8 120.1,35.8 120.8,36.1 121.5,36.2 122.1,36.2 122.8,36.1 123.5,35.8 124.2,35.6 124.8,35.5 125.5,35.5 126.2,35.6 126.5,35.6 126.8,35.7 127.5,36.2 128.2,36.8 128.8,37.3 129.5,36.9 130.1,36.3 130.2,35.9 130.9,35.5 131.2,35.4 131.5,35.2 132.2,35.1 132.5,35.1 132.9,35.0 133.5,34.9 134.2,34.9 134.9,34.8 135.5,34.8 136.2,35.2 136.9,35.0 137.6,35.1 138.2,35.0 138.9,34.9 139.6,34.7 140.2,34.8 140.9,34.8 141.6,34.7 141.8,34.6 142.3,34.5 142.9,34.3 143.6,34.2 144.3,34.1 144.9,34.2 145.5,34.2 145.6,34.2 146.3,34.2 146.8,34.2 146.9,34.2 147.6,34.3 148.1,35.1 148.3,35.9 149.0,35.3 149.6,35.9 150.3,36.3 151.0,35.8 151.6,35.4 152.2,35.2 152.3,35.0 153.0,34.9 153.6,35.4 154.3,38.9 154.8,42.5 155.0,44.4 155.7,43.7 156.3,48.0 156.6,48.9 157.0,48.3 157.7,46.5 158.3,42.9 159.0,39.7 159.7,37.5 160.3,36.0 161.0,35.2 161.7,35.0 162.4,34.9 163.0,34.9 163.1,34.9 163.7,35.0 164.4,35.1 164.7,35.1 165.0,35.1 165.7,35.3 166.0,35.4 166.4,35.5 167.1,35.7 167.3,35.8 167.7,35.8 168.4,35.9 169.1,36.3 169.7,36.4 170.4,37.1 171.1,37.8 171.7,38.4 172.4,38.7 173.1,39.1 173.2,39.4 173.8,39.8 174.4,39.6 175.1,40.5 175.8,40.4 176.4,39.9 177.1,39.1 177.7,38.5 177.8,38.0 178.4,38.1 179.1,38.8 179.8,41.1 180.5,41.6 181.1,39.6 181.8,42.2 182.1,39.4 182.5,38.4 183.1,39.7 183.8,38.8 184.5,39.0 185.1,39.3 185.8,39.3 186.5,39.3 186.8,39.6 187.2,38.8 187.8,38.0 188.5,37.8 189.2,38.9 189.8,40.9 190.5,44.0 191.2,49.0 191.8,52.9 192.5,51.8 193.0,49.7 193.2,49.3 193.9,46.3 194.5,42.4 195.2,40.5 195.9,41.8 196.5,49.8 197.2,67.0 197.9,67.5 198.6,71.0 199.2,66.1 199.9,63.6 200.6,65.7 201.2,60.9 201.9,61.0 202.6,53.0 203.2,47.7 203.9,47.0 204.6,45.0 205.2,45.5 205.3,47.1 205.9,46.4 206.6,45.3 207.3,42.3 207.9,41.9 208.6,42.1 208.8,41.3 209.3,46.7 209.9,53.1 210.6,60.1 211.3,58.9 212.0,54.4 212.6,52.9 212.7,53.9 213.3,55.6 214.0,56.0 214.6,56.5 215.3,53.9 216.0,53.0 216.6,55.2 216.9,51.6 217.3,55.8 218.0,54.0 218.7,56.2 219.3,54.6 220.0,56.0" fill="none" stroke="#ffbd84" stroke-width="2.2" stroke-linejoin="round"/>
+                  <g text-anchor="middle">
+                    <text x="53" y="39" fill="#ffbd84" font-size="15" font-weight="700">haze</text>
+                    <path d="M178 20L198.6 71.0 M211 27L210.6 60.1" fill="none" stroke="#a9c4e4"/>
+                    <text x="178" y="16" fill="#ffcf89" font-size="15" font-weight="700">CH₄</text>
+                    <text x="211" y="23" fill="#ffcf89" font-size="15" font-weight="700">H₂O</text>
+                    <g fill="#bdcecf" font-size="13">
+                      <text x="33" y="112">0.25</text><text x="97.9" y="112">0.50</text><text x="162.9" y="112">0.75</text><text x="214.8" y="112">0.95</text>
+                      <text x="126" y="130">Wavelength (μm)</text>
+                      <text x="15" y="60" transform="rotate(-90 15 60)">Reflectance</text>
+                    </g>
+                  </g>
+                </svg>
+                <figcaption>Hazy Archean Earth · <a href="https://doi.org/10.1089/ast.2015.1422">Arney et al. (2016)</a></figcaption>
+              </figure>
+              <figure class="hero-slide" hidden>
+                <svg class="earth-schematic" viewBox="0 0 232 134" role="img" aria-labelledby="hero-k2-spectrum-title hero-k2-spectrum-desc">
+                  <title id="hero-k2-spectrum-title">Modeled K2-18 b reflected-light spectrum</title>
+                  <desc id="hero-k2-spectrum-desc">Samantha Gilbert-Janizek’s rfast model. The shaded 0.25 to 0.40 micrometer interval highlights the short-wavelength rise consistent with Rayleigh scattering in a hydrogen-rich atmosphere. The hydrogen annotation refers to Rayleigh scattering, whose cross section scales approximately as wavelength to the negative fourth power. Labels mark a blended methane and water feature near 0.73 micrometers, methane near 0.89 micrometers, and water near 0.93 micrometers.</desc>
+                  <path d="M33 20H72V96H33Z" fill="#a8c9ff" opacity=".14"/>
+                  <path d="M33 45h187 M33 71h187" fill="none" stroke="#345263"/>
+                  <path d="M33 20v76h187 M33 96v4 M97.9 96v4 M162.9 96v4 M214.8 96v4" fill="none" stroke="#7b98aa"/>
+                  <path d="M33.0,32.7 33.7,33.4 34.3,34.0 35.0,34.8 35.7,35.5 36.4,36.2 37.0,36.9 37.7,37.7 38.2,38.2 38.4,38.5 39.0,39.2 39.7,39.9 40.4,40.7 41.0,41.3 41.7,41.9 42.4,42.5 43.1,43.0 43.4,43.2 43.7,43.3 44.4,43.7 45.1,44.0 45.7,44.3 46.4,44.4 46.5,44.4 47.1,44.5 47.7,44.7 48.4,45.0 49.1,45.4 49.8,45.7 49.9,45.7 50.4,45.8 51.1,46.2 51.8,46.6 52.4,46.9 53.0,47.2 53.1,47.3 53.8,47.7 54.4,48.1 55.1,48.5 55.8,48.9 56.4,49.2 56.5,49.3 57.1,49.6 57.8,50.1 58.5,50.5 59.1,50.8 59.8,51.1 60.3,51.4 60.5,51.5 61.2,52.0 61.8,52.5 62.5,53.1 63.2,53.3 63.8,53.3 64.5,53.5 65.2,54.1 65.8,54.6 66.5,54.9 66.8,54.9 67.2,54.9 67.9,55.0 68.5,55.3 69.2,55.5 69.9,55.9 70.5,56.4 71.2,57.1 71.9,58.9 72.5,57.1 73.2,57.0 73.3,57.1 73.9,57.3 74.6,57.7 75.2,57.9 75.9,58.6 76.6,58.7 77.2,58.6 77.9,58.6 78.6,59.1 79.2,59.3 79.9,59.7 80.6,59.5 81.3,59.7 81.9,60.0 82.3,60.8 82.6,61.3 83.3,63.3 83.9,64.8 84.6,61.0 85.3,61.0 85.9,61.0 86.6,62.1 87.3,61.2 88.0,61.3 88.6,61.5 89.3,62.1 90.0,64.3 90.6,64.3 91.3,63.3 92.0,62.3 92.7,62.4 92.7,62.4 93.3,62.6 94.0,66.1 94.7,66.6 95.3,64.3 96.0,63.7 96.7,63.2 97.3,63.2 98.0,65.2 98.7,69.9 99.4,70.8 100.0,74.5 100.7,69.0 101.4,65.2 102.0,63.9 102.7,63.9 103.1,64.0 103.4,64.1 104.0,64.9 104.7,65.1 105.4,65.5 106.1,65.5 106.7,64.9 107.4,66.1 108.1,69.2 108.7,74.4 109.4,74.2 110.1,72.6 110.7,68.2 110.9,67.4 111.4,66.0 112.1,65.4 112.8,65.4 113.4,65.4 114.1,65.7 114.8,66.1 115.4,68.7 116.1,78.6 116.8,70.8 117.5,73.1 118.1,71.9 118.7,70.9 118.8,70.8 119.5,69.5 120.1,71.0 120.8,83.1 121.5,85.3 122.1,82.7 122.8,82.1 123.5,79.6 124.2,71.9 124.8,69.5 125.5,68.2 126.2,66.6 126.5,66.5 126.8,66.6 127.5,67.5 128.2,68.4 128.8,70.0 129.5,69.2 130.1,68.4 130.2,68.5 130.9,74.5 131.2,76.0 131.5,73.1 132.2,68.8 132.5,69.5 132.9,72.1 133.5,73.1 134.2,74.2 134.9,71.2 135.5,74.1 136.2,83.9 136.9,77.2 137.6,78.0 138.2,80.0 138.9,80.0 139.6,73.4 140.2,69.5 140.9,69.3 141.6,68.7 141.8,68.6 142.3,68.1 142.9,67.4 143.6,67.3 144.3,68.0 144.9,68.2 145.5,70.1 145.6,70.4 146.3,72.0 146.8,70.4 146.9,70.4 147.6,77.3 148.1,87.3 148.3,88.7 149.0,80.9 149.6,84.5 150.3,90.2 151.0,84.5 151.6,86.6 152.2,85.8 152.3,85.8 153.0,79.0 153.6,82.0 154.3,93.5 154.8,94.5 155.0,94.2 155.7,90.9 156.3,94.5 156.6,94.7 157.0,93.4 157.7,94.2 158.3,91.0 159.0,87.2 159.7,83.3 160.3,78.5 161.0,74.5 161.7,72.1 162.4,70.3 163.0,68.6 163.1,68.4 163.7,68.2 164.4,68.7 164.7,68.6 165.0,68.6 165.7,68.5 166.0,68.7 166.4,69.4 167.1,70.0 167.3,69.7 167.7,69.4 168.4,70.1 169.1,71.0 169.7,71.5 170.4,73.4 171.1,76.8 171.7,78.7 172.4,85.5 173.1,85.9 173.2,85.7 173.8,83.4 174.4,79.7 175.1,84.2 175.8,84.9 176.4,88.3 177.1,82.4 177.7,81.2 177.8,81.7 178.4,85.3 179.1,91.8 179.8,92.2 180.5,91.4 181.1,86.5 181.8,91.1 182.1,91.8 182.5,88.9 183.1,88.2 183.8,89.0 184.5,89.6 185.1,91.2 185.8,88.2 186.5,83.0 186.8,81.4 187.2,76.5 187.8,74.5 188.5,72.1 189.2,75.0 189.8,76.9 190.5,81.3 191.2,86.9 191.8,88.9 192.5,88.2 193.0,87.2 193.2,86.2 193.9,83.0 194.5,81.9 195.2,84.5 195.9,91.0 196.5,94.7 197.2,95.8 197.9,95.8 198.6,95.9 199.2,95.9 199.9,95.9 200.6,95.9 201.2,95.9 201.9,95.9 202.6,95.5 203.2,94.7 203.9,95.1 204.6,94.9 205.2,95.2 205.3,95.3 205.9,95.4 206.6,94.2 207.3,92.5 207.9,92.0 208.6,92.1 208.8,92.4 209.3,95.0 209.9,95.9 210.6,95.9 211.3,95.8 212.0,95.5 212.6,95.8 212.7,95.8 213.3,95.9 214.0,95.8 214.6,95.9 215.3,95.8 216.0,95.8 216.6,95.7 216.9,95.7 217.3,95.8 218.0,95.9 218.7,95.3 219.3,93.4 220.0,92.9" fill="none" stroke="#a8c9ff" stroke-width="2.2" stroke-linejoin="round"/>
+                  <g text-anchor="middle">
+                    <text x="52.5" y="72" fill="#a8c9ff" font-size="11" font-weight="700"><tspan x="52.5">H₂</tspan><tspan x="52.5" dy="13" textLength="34" lengthAdjust="spacingAndGlyphs">scatter</tspan></text>
+                    <path d="M135 56L156.6 94.7" fill="none" stroke="#ffcf89"/>
+                    <text x="135" y="52" fill="#ffcf89" font-size="13" font-weight="700">blend</text>
+                    <path d="M172 58L200.6 95.9" fill="none" stroke="#ffcf89"/><text x="172" y="54" fill="#ffcf89" font-size="15" font-weight="700">CH₄</text><path d="M214 41L210.6 95.9" fill="none" stroke="#ffcf89"/><text x="214" y="37" fill="#ffcf89" font-size="15" font-weight="700">H₂O</text>
+                    <g fill="#bdcecf" font-size="13">
+                      <text x="33" y="112">0.25</text><text x="97.9" y="112">0.50</text><text x="162.9" y="112">0.75</text><text x="214.8" y="112">0.95</text>
+                      <text x="126" y="130">Wavelength (μm)</text>
+                      <text x="15" y="60" transform="rotate(-90 15 60)">Reflectance</text>
+                    </g>
+                  </g>
+                </svg>
+                <figcaption>K2-18 b model · S. Gilbert-Janizek</figcaption>
+              </figure>
+            </div>
           </div>
         </div>
       </div>

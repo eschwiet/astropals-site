@@ -212,3 +212,72 @@ html {
 @media (max-width: 36rem) {
   .hero-observation { grid-template-columns: minmax(0, 1fr); }
 }
+
+.hero-slideshow--paired > .hero-observation {
+  margin-top: 1rem;
+}
+
+.hero-slideshow--paired > .slides {
+  align-items: start;
+}
+
+.hero-slideshow--paired .slides.is-ready .hero-slide:not(.is-active) figcaption {
+  visibility: hidden;
+}
+
+.hero-slideshow--paired .spectrum-slides {
+  align-items: start;
+}
+
+.hero-slideshow--paired .spectrum-slides .hero-slide > .earth-schematic {
+  aspect-ratio: 232 / 134;
+}
+
+.hero-slideshow--paired .spectrum-slides .hero-slide figcaption {
+  margin-top: .35rem;
+}
+
+@media (max-width: 48rem) {
+  .hero-grid:has(.hero-slideshow--paired) {
+    gap: 1.25rem;
+  }
+
+  .hero-slideshow--paired > .slides .hero-slide > :is(svg, img) {
+    aspect-ratio: 16 / 9;
+    max-height: none;
+  }
+
+  .hero-slideshow--paired > .slides .hero-slide figcaption {
+    margin-top: .45rem;
+    min-height: 2.9em;
+  }
+
+  .hero-slideshow--paired > .hero-observation {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: .5rem;
+  }
+
+  .hero-slideshow--paired > .hero-observation > div:first-child {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: .78rem;
+    line-height: 1.4;
+  }
+
+  .hero-slideshow--paired > .hero-observation > div:first-child > img {
+    height: auto;
+    max-height: 5.5rem;
+    margin-bottom: .25rem;
+  }
+}
+
+@media (max-width: 22rem) {
+  .hero-slideshow--paired > .hero-observation {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-slideshow--paired .earth-schematic {
+    width: min(100%, 15rem);
+  }
+}
