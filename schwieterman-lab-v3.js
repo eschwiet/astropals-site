@@ -21,7 +21,10 @@ function showSlide(index) {
   if (slideCount) slideCount.textContent = (currentSlide + 1) + " of " + slideGroups[0].length;
   slideshow.dataset.mode = currentSlide < 3 ? "reflectance" : "transmission";
   for (const instrument of instruments) {
-    instrument.hidden = instrument.dataset.instrument !== slideshow.dataset.mode;
+    const active = instrument.dataset.instrument === slideshow.dataset.mode;
+    instrument.classList.toggle("is-active", active);
+    instrument.inert = !active;
+    instrument.setAttribute("aria-hidden", String(!active));
   }
   for (const group of slideGroups) {
     group.forEach((slide, position) => {
@@ -93,7 +96,7 @@ for (const panel of [...stages, instrumentStage]) {
 document.addEventListener("visibilitychange", scheduleNext);
 
 showSlide(0);
-stages.forEach((stage) => stage.classList.add("is-ready"));
-slideGroups.flat().forEach((slide) => { slide.hidden = false; });
+for (const stage of [...stages, instrumentStage]) stage.classList.add("is-ready");
+for (const panel of [...slideGroups.flat(), ...instruments]) panel.hidden = false;
 controls.hidden = false;
 updatePlayback();
