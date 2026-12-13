@@ -312,3 +312,11 @@ html {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+.pi-card > img,
+.person-card > img,
+.former-portrait {
+  background: var(--deep);
+  object-fit: contain;
+  object-position: center;
+}
