@@ -10,7 +10,7 @@
   <link rel="canonical" href="https://astropals.space/">
   <link rel="stylesheet" href="schwieterman-lab-v2.css">
   <link rel="stylesheet" href="schwieterman-lab-v3.css?v=sync-telescopes">
-  <link rel="stylesheet" href="schwieterman-lab-v4.css?v=jwst-slides">
+  <link rel="stylesheet" href="schwieterman-lab-v4.css?v=video-controls">
   <script src="schwieterman-lab-v3.js?v=life-slides" defer></script>
   <script type="application/ld+json">
   {
@@ -381,7 +381,14 @@
           <figure class="observation-panel" id="earth-as-an-exoplanet" aria-labelledby="telescope-title">
             <h3 id="telescope-title">Earth as an Exoplanet</h3>
             <p class="observation-intro"><strong>What should a telescope measure?</strong> We use modern Earth as a test case. Modeling how its spectrum changes with its atmosphere, viewing angle, and rotation helps us identify the wavelengths and spectral resolution that NASA’s planned <a href="https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/">Habitable Worlds Observatory</a> would need to characterize rocky planets and search for signs of life.</p>
-            <video controls loop muted preload="none" playsinline poster="assets/research/earth-spectrum-poster.jpg" width="1760" height="737" aria-label="Simulated rotating modern Earth and its changing reflected-light spectrum" aria-describedby="earth-video-caption" src="assets/research/earth-from-moon-spectrum.mp4"></video>
+            <div class="earth-video-frame">
+              <video id="earth-spectrum-video" controls loop muted preload="none" playsinline poster="assets/research/earth-spectrum-poster.jpg" width="1760" height="737" aria-label="Simulated rotating modern Earth and its changing reflected-light spectrum" aria-describedby="earth-video-caption" src="assets/research/earth-from-moon-spectrum.mp4"></video>
+              <img class="earth-video-preview" src="assets/research/earth-spectrum-poster.jpg" width="1760" height="737" alt="" loading="lazy" hidden>
+            </div>
+            <div class="earth-video-actions" hidden>
+              <button type="button" aria-controls="earth-spectrum-video">Play animation</button>
+              <a href="assets/research/earth-from-moon-spectrum.mp4" target="_blank" rel="noopener" aria-label="Open full-size video in a new tab">Open full-size video</a>
+            </div>
             <figcaption>
               <p id="earth-video-caption"><strong>Modern Earth as seen from the Moon, a stand-in for a distant exoplanet.</strong> This simulation shows how the reflected-light spectrum of the whole visible disk changes as Earth rotates and changes phase. Animation by Jacob Lustig-Yaeger. Modeled spectra by Eddie Schwieterman with the Virtual Planetary Laboratory team.</p>
               <details>
@@ -638,13 +645,44 @@
     const earthVideo = document.querySelector("#earth-as-an-exoplanet video");
     const preferReducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
+    if (earthVideo) {
+      const phoneLayout = matchMedia("(max-width: 48rem)");
+      const videoPreview = document.querySelector(".earth-video-preview");
+      const videoActions = document.querySelector(".earth-video-actions");
+      const playbackButton = videoActions.querySelector("button");
+      let hasPlayed = false;
+
+      function updateVideoControls() {
+        earthVideo.controls = !phoneLayout.matches;
+        videoActions.hidden = !phoneLayout.matches;
+        videoPreview.hidden = !phoneLayout.matches || hasPlayed;
+        playbackButton.textContent = earthVideo.paused ? "Play animation" : "Pause animation";
+      }
+
+      playbackButton.addEventListener("click", () => {
+        if (earthVideo.paused) {
+          earthVideo.play().catch(updateVideoControls);
+        } else {
+          earthVideo.pause();
+        }
+      });
+      earthVideo.addEventListener("play", updateVideoControls);
+      earthVideo.addEventListener("pause", updateVideoControls);
+      earthVideo.addEventListener("playing", () => {
+        hasPlayed = true;
+        updateVideoControls();
+      }, { once: true });
+      phoneLayout.addEventListener("change", updateVideoControls);
+      updateVideoControls();
+    }
+
     if (earthVideo && "IntersectionObserver" in window && !preferReducedMotion.matches) {
       const videoObserver = new IntersectionObserver(([entry], observer) => {
         if (!entry.isIntersecting || entry.intersectionRatio < 0.5) return;
 
         observer.disconnect();
         if (!preferReducedMotion.matches && earthVideo.paused && earthVideo.currentTime === 0) {
-          // Native controls remain available if the browser blocks autoplay.
+          // The playback control remains available if the browser blocks autoplay.
           earthVideo.play().catch(() => {});
         }
       }, { threshold: 0.5 });

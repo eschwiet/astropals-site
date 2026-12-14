@@ -140,6 +140,46 @@ html {
   background: var(--deep);
 }
 
+.earth-video-frame { position: relative; }
+.earth-video-preview[hidden] { display: none; }
+
+
+.earth-video-preview:not([hidden]) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.earth-video-actions:not([hidden]) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .55rem 1rem;
+  margin: .7rem 0;
+}
+
+.earth-video-actions button,
+.earth-video-actions a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  font: inherit;
+}
+
+.earth-video-actions button {
+  padding: .35rem .85rem;
+  color: var(--ink);
+  background: var(--deep);
+  border: 1px solid #7b98aa;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.earth-video-actions a { color: var(--teal); }
+
 .earth-history-plot span {
   display: inline-block;
   margin-top: .45rem;
