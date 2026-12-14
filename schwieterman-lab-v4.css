@@ -359,10 +359,48 @@ html {
   white-space: nowrap;
 }
 
-.pi-card > img,
-.person-card > img,
-.former-portrait {
-  background: var(--deep);
+.portrait-band {
+  height: clamp(17rem, 27vw, 20rem);
+  overflow: hidden;
+  background: linear-gradient(150deg, var(--deep), var(--panel));
+}
+
+.portrait-band > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: transparent;
   object-fit: contain;
   object-position: center;
+  transform: scale(var(--portrait-zoom, 1));
+  transform-origin: var(--portrait-focus, center);
+}
+
+.pi-card > .portrait-band {
+  position: relative;
+  height: auto;
+  min-height: 27rem;
+}
+
+.pi-card > .portrait-band img { position: absolute; inset: 0; }
+
+@media (min-width: 40rem) and (max-width: 55rem) {
+  .people-grid,
+  .former-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+  .people-grid > article,
+  .former-grid > article { grid-column: span 2; }
+
+  .people-grid > article:last-child,
+  .former-grid > article:last-child {
+    display: block;
+    grid-column: 2 / span 2;
+  }
+}
+
+@media (max-width: 55rem) {
+  .pi-card > .portrait-band {
+    min-height: 0;
+    height: clamp(18rem, 54vw, 24rem);
+  }
 }
