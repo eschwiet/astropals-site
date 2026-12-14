@@ -10,7 +10,6 @@ const nextButton = controls.querySelector("[data-slide-next]");
 const slideCount = controls.querySelector(".slide-count");
 const slideStatus = controls.querySelector(".slide-status");
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
-const hoverAvailable = matchMedia("(hover: hover)");
 const slideDelay = 3000;
 const modeNames = {
   reflectance: "HWO reflectance",
@@ -43,10 +42,8 @@ function showSlide(index) {
 
 function scheduleNext() {
   clearTimeout(timer);
-  const interacting = [...stages, instrumentStage].some((panel) =>
-    panel.matches(":focus-within") || (hoverAvailable.matches && panel.matches(":hover"))
-  );
-  if (!playing || document.hidden || interacting || controls.querySelector(":focus-visible")) return;
+  const panelHasFocus = [...stages, instrumentStage].some((panel) => panel.matches(":focus-within"));
+  if (!playing || document.hidden || panelHasFocus || controls.querySelector(":focus-visible")) return;
   timer = setTimeout(() => {
     showSlide(currentSlide + 1);
     scheduleNext();
@@ -93,8 +90,6 @@ reducedMotion.addEventListener("change", () => {
   updatePlayback();
 });
 for (const panel of [...stages, instrumentStage]) {
-  panel.addEventListener("mouseenter", scheduleNext);
-  panel.addEventListener("mouseleave", scheduleNext);
   panel.addEventListener("focusin", scheduleNext);
   panel.addEventListener("focusout", () => setTimeout(scheduleNext, 0));
 }
