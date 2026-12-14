@@ -12,6 +12,11 @@ const slideStatus = controls.querySelector(".slide-status");
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const hoverAvailable = matchMedia("(hover: hover)");
 const slideDelay = 3000;
+const modeNames = {
+  reflectance: "HWO reflectance",
+  transmission: "JWST transmission",
+  emission: "LIFE thermal emission",
+};
 let currentSlide = 0;
 let playing = !reducedMotion.matches;
 let timer;
@@ -19,7 +24,7 @@ let timer;
 function showSlide(index) {
   currentSlide = (index + slideGroups[0].length) % slideGroups[0].length;
   if (slideCount) slideCount.textContent = (currentSlide + 1) + " of " + slideGroups[0].length;
-  slideshow.dataset.mode = currentSlide < 3 ? "reflectance" : "transmission";
+  slideshow.dataset.mode = instruments[Math.floor(currentSlide / 3)].dataset.instrument;
   for (const instrument of instruments) {
     const active = instrument.dataset.instrument === slideshow.dataset.mode;
     instrument.classList.toggle("is-active", active);
@@ -60,7 +65,7 @@ function moveSlide(delta) {
   showSlide(currentSlide + delta);
   if (slideStatus) {
     const caption = slideGroups[0][currentSlide].querySelector("figcaption");
-    const mode = slideshow.dataset.mode === "reflectance" ? "HWO reflectance" : "JWST transmission";
+    const mode = modeNames[slideshow.dataset.mode];
     slideStatus.textContent = "Image " + slideCount.textContent + ". " + caption.textContent.trim() + ". " + mode + ".";
   }
   scheduleNext();
