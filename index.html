@@ -8,6 +8,21 @@
   <meta name="description" content="The Schwieterman Lab at UC Riverside studies rocky exoplanets, planetary atmospheres, biosignatures, and the search for life beyond Earth.">
   <title>Planetary Astrobiology Lab | Exoplanets and Astrobiology at UC Riverside</title>
   <link rel="canonical" href="https://astropals.space/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Planetary Astrobiology Lab">
+  <meta property="og:url" content="https://astropals.space/">
+  <meta property="og:title" content="Planetary Astrobiology Lab (PALs)">
+  <meta property="og:description" content="Exploring planetary atmospheres, habitability, and remotely detectable signs of life at UC Riverside.">
+  <meta property="og:image" content="https://astropals.space/assets/pals-spectrum-180.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PALs, UC Riverside. Can we recognize life from afar? A rainbow reflectance spectrum appears beside a turquoise ocean planet illustrated by Sohail Wasif.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Planetary Astrobiology Lab (PALs)">
+  <meta name="twitter:description" content="Exploring planetary atmospheres, habitability, and remotely detectable signs of life at UC Riverside.">
+  <meta name="twitter:image" content="https://astropals.space/assets/pals-spectrum-180.jpg">
+  <meta name="twitter:image:alt" content="PALs, UC Riverside. Can we recognize life from afar? A rainbow reflectance spectrum appears beside a turquoise ocean planet illustrated by Sohail Wasif.">
   <link rel="stylesheet" href="schwieterman-lab-v2.css">
   <link rel="stylesheet" href="schwieterman-lab-v3.css?v=sync-telescopes">
   <link rel="stylesheet" href="schwieterman-lab-v4.css?v=portrait-framing">
@@ -20,20 +35,54 @@
         "@type": "ResearchOrganization",
         "@id": "https://astropals.space/#lab",
         "name": "Planetary Astrobiology Lab",
-        "alternateName": ["Schwieterman Lab", "the PALs"],
+        "alternateName": [
+          "Schwieterman Lab",
+          "the PALs",
+          "PALs"
+        ],
         "url": "https://astropals.space/",
         "logo": "https://astropals.space/assets/research/pals-teal-on-light-no-nickname.webp",
         "description": "The Schwieterman Lab at UC Riverside studies rocky exoplanets, planetary atmospheres, biosignatures, and the search for life beyond Earth.",
         "parentOrganization": {
-          "@type": "CollegeOrUniversity",
-          "name": "University of California, Riverside",
-          "url": "https://www.ucr.edu/"
+          "@type": "Organization",
+          "@id": "https://epsci.ucr.edu/",
+          "name": "Department of Earth and Planetary Sciences",
+          "url": "https://epsci.ucr.edu/",
+          "parentOrganization": {
+            "@type": "CollegeOrUniversity",
+            "@id": "https://www.ucr.edu/",
+            "name": "University of California, Riverside",
+            "url": "https://www.ucr.edu/"
+          }
         },
         "member": {
-          "@type": "Person",
-          "@id": "https://eddieschwieterman.com/#edward-schwieterman",
-          "name": "Edward W. Schwieterman",
-          "url": "https://eddieschwieterman.com/"
+          "@type": "OrganizationRole",
+          "roleName": "Head of Lab",
+          "member": {
+            "@type": "Person",
+            "@id": "https://eddieschwieterman.com/#edward-schwieterman",
+            "name": "Edward W. Schwieterman",
+            "url": "https://eddieschwieterman.com/"
+          }
+        }
+      },
+      {
+        "@type": "ImageObject",
+        "@id": "https://astropals.space/#sharing-card",
+        "contentUrl": "https://astropals.space/assets/pals-spectrum-180.jpg",
+        "width": 1200,
+        "height": 630,
+        "creditText": "Planet artwork by Sohail Wasif (UC Riverside), Pidhorodetska et al. (2026), CC BY 4.0. The planet was cropped and the modeled reflectance curve was traced, rescaled and colored.",
+        "isBasedOn": {
+          "@type": "ImageObject",
+          "contentUrl": "https://eddieschwieterman.com/assets/outer-habitable-zone.jpg",
+          "creator": {
+            "@type": "Person",
+            "name": "Sohail Wasif"
+          },
+          "copyrightNotice": "Copyright held by the authors of Pidhorodetska et al. (2026).",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "citation": "https://doi.org/10.3847/1538-4357/ae9869"
         }
       },
       {
